@@ -4,10 +4,10 @@
   "version": "0.1.0",
   "description": "Keyboard-first target ranking and numeric hints.",
   "permissions": ["storage"],
-  "host_permissions": ["<all_urls>"],
+  "host_permissions": ["http://*/*", "https://*/*"],
   "content_scripts": [
     {
-      "matches": ["<all_urls>"],
+      "matches": ["http://*/*", "https://*/*"],
       "js": ["content.js"],
       "all_frames": false,
       "run_at": "document_idle"
@@ -24,7 +24,7 @@
       "description": "Open Pounce"
     },
     "input-first": {
-      "description": "Open Pounce in input-first mode"
+      "description": "Open Pounce search (focus-only preview)"
     }
   }
 }

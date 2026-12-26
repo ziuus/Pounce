@@ -58,11 +58,11 @@ function readBundle(browser: "chrome" | "firefox", fileName: string): string {
 function assertManifestContract(browser: "chrome" | "firefox", manifest: Manifest): void {
   assert.equal(manifest.manifest_version, 3, `${browser} manifest is not MV3`);
   assert.deepEqual(manifest.permissions, ["storage"], `${browser} permissions differ`);
-  assert.deepEqual(manifest.host_permissions, ["<all_urls>"], `${browser} hosts differ`);
+  assert.deepEqual(manifest.host_permissions, ["http://*/*", "https://*/*"], `${browser} hosts differ`);
   assert.equal(manifest.content_scripts.length, 1, `${browser} content script count differs`);
   const [contentScript] = manifest.content_scripts;
   assert.ok(contentScript, `${browser} content script is missing`);
-  assert.deepEqual(contentScript.matches, ["<all_urls>"], `${browser} content matches differ`);
+  assert.deepEqual(contentScript.matches, ["http://*/*", "https://*/*"], `${browser} content matches differ`);
   assert.deepEqual(contentScript.js, ["content.js"], `${browser} content files differ`);
   assert.equal(contentScript.all_frames, false, `${browser} all_frames differs`);
   assert.deepEqual(
