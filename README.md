@@ -6,6 +6,9 @@ The repository also contains an experimental Chrome/Firefox keyboard-focus
 preview. It is not a finished or browser-verified extension. The pure core API
 remains the supported package interface.
 
+See the [architecture and runtime boundaries](docs/architecture.md) for the
+supported core, experimental preview, and distribution diagram.
+
 > Building this in the open — if it saves you time, a star helps others find it.
 > Found a bug, or have an idea? [Open an issue](https://github.com/ziuus/Pounce/issues).
 > New ranking heuristics and target-format ideas welcome.
