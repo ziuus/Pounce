@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="790" viewBox="0 0 1180 790" role="img" aria-labelledby="title desc">
+  <title id="title">Pounce architecture and runtime boundaries</title>
+  <desc id="desc">Supported plain-data caller flows through ranking and numeric hints to results. An experimental manually initiated local focus preview consumes the core but not the separate history scaffold. Build emits the ESM core and experimental browser assets. Tests are synthetic; real-browser acceptance remains separate.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0 L8 4.5 L0 9 z" fill="#586579"/>
+    </marker>
+    <style>
+      text { font-family: sans-serif; fill: #17253b; }
+      .headline { font-size: 31px; font-weight: 700; }
+      .subtitle { font-size: 15px; fill: #526176; }
+      .section { font-size: 16px; font-weight: 700; }
+      .label { font-size: 15px; font-weight: 700; }
+      .body { font-size: 13px; fill: #43536b; }
+      .small { font-size: 12px; fill: #526176; }
+      .flow { stroke: #586579; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+      .box { fill: #ffffff; stroke: #b8c5d5; stroke-width: 1.2; }
+    </style>
+  </defs>
+  <rect width="1180" height="790" fill="#ffffff"/>
+  <text x="42" y="53" class="headline">Pounce  /  Architecture</text>
+  <text x="43" y="77" class="subtitle">Supported deterministic core • experimental focus preview • distribution boundary</text>
+
+  <rect x="32" y="104" width="1116" height="228" rx="15" fill="#f0faf7" stroke="#8ac4ae" stroke-width="1.5"/>
+  <text x="54" y="135" class="section" fill="#165c47">01   SUPPORTED CORE</text>
+  <text x="54" y="157" class="body">Plain data only — no browser, persistence, provider, or network dependency</text>
+  <rect x="54" y="178" width="241" height="116" rx="9" class="box"/>
+  <text x="69" y="202" class="label">Caller inputs</text>
+  <text x="69" y="225" class="body">Target metadata and query</text>
+  <text x="69" y="247" class="body">Optional usage-count map</text>
+  <text x="69" y="271" class="small">Caller owns data and actions</text>
+  <path d="M295 236 H321" class="flow"/>
+  <rect x="327" y="178" width="241" height="116" rx="9" class="box"/>
+  <text x="342" y="202" class="label">Normalize + rank</text>
+  <text x="342" y="225" class="body">Unicode-preserving match tiers</text>
+  <text x="342" y="247" class="body">Deterministic metadata order</text>
+  <text x="342" y="271" class="small">src/index.ts</text>
+  <path d="M568 236 H594" class="flow"/>
+  <rect x="600" y="178" width="241" height="116" rx="9" class="box"/>
+  <text x="615" y="202" class="label">Assign numeric hints</text>
+  <text x="615" y="225" class="body">Fixed-width, unique strings</text>
+  <text x="615" y="247" class="body">Assigned after ranking</text>
+  <text x="615" y="271" class="small">Pure transformation</text>
+  <path d="M841 236 H867" class="flow"/>
+  <rect x="873" y="178" width="253" height="116" rx="9" class="box"/>
+  <text x="888" y="202" class="label">Ranked result data</text>
+  <text x="888" y="225" class="body">Target, tier, usage, hint</text>
+  <text x="888" y="247" class="body">Input objects not mutated</text>
+  <text x="888" y="271" class="small">No activation or side effect</text>
+  <text x="54" y="316" class="small">The core does not establish browser eligibility or decide what a caller does next.</text>
+
+  <rect x="32" y="346" width="1116" height="257" rx="15" fill="#f2f6ff" stroke="#9eb7e0" stroke-width="1.5"/>
+  <text x="54" y="378" class="section" fill="#254f96">02   EXPERIMENTAL BROWSER PREVIEW</text>
+  <text x="54" y="400" class="body">Manually initiated, local UI — distinct from the supported package interface</text>
+  <rect x="54" y="421" width="241" height="94" rx="9" class="box"/>
+  <text x="69" y="447" class="label">User controls preview</text>
+  <text x="69" y="471" class="body">Local keyboard-focus UI</text>
+  <text x="69" y="491" class="small">Not an automation interface</text>
+  <path d="M295 468 H321" class="flow"/>
+  <rect x="327" y="421" width="241" height="94" rx="9" class="box"/>
+  <text x="342" y="447" class="label">Local preview state</text>
+  <text x="342" y="471" class="body">Eligible candidates and query</text>
+  <text x="342" y="491" class="small">In-memory; content + labels</text>
+  <path d="M568 468 H594" class="flow"/>
+  <rect x="600" y="421" width="241" height="94" rx="9" fill="#ffffff" stroke="#70b39c" stroke-width="1.5"/>
+  <text x="615" y="447" class="label">Same pure core</text>
+  <text x="615" y="471" class="body">Ranked, hinted results</text>
+  <text x="615" y="491" class="small">No history writes</text>
+  <path d="M841 468 H867" class="flow"/>
+  <rect x="873" y="421" width="253" height="94" rx="9" class="box"/>
+  <text x="888" y="447" class="label">Visible list • focus only</text>
+  <text x="888" y="471" class="body">No click, navigation or submit</text>
+  <text x="888" y="491" class="small">Page may observe focus</text>
+  <rect x="54" y="531" width="1072" height="52" rx="8" fill="#ffffff" stroke="#9ea8b7" stroke-dasharray="5 4"/>
+  <text x="69" y="553" class="label">Separate scaffolding — not on the preview data path</text>
+  <text x="69" y="573" class="body">Manual control is separate; preview labels, queries and picks do not reach history storage. Broader scanner is unused.</text>
+
+  <rect x="32" y="617" width="1116" height="137" rx="15" fill="#f7f8fa" stroke="#c2cbd6" stroke-width="1.5"/>
+  <text x="54" y="646" class="section">03   BUILD + ACCEPTANCE</text>
+  <rect x="54" y="664" width="241" height="64" rx="8" class="box"/>
+  <text x="69" y="689" class="label">TypeScript source</text>
+  <text x="69" y="709" class="small">Core and extension code</text>
+  <path d="M295 696 H321" class="flow"/>
+  <rect x="327" y="664" width="241" height="64" rx="8" class="box"/>
+  <text x="342" y="689" class="label">TypeScript + esbuild</text>
+  <text x="342" y="709" class="small">Declarations and browser bundles</text>
+  <path d="M568 696 H594" class="flow"/>
+  <rect x="600" y="664" width="241" height="64" rx="8" class="box"/>
+  <text x="615" y="689" class="label">Package outputs</text>
+  <text x="615" y="709" class="small">ESM core + experimental assets</text>
+  <path d="M841 696 H867" class="flow"/>
+  <rect x="873" y="664" width="253" height="64" rx="8" class="box"/>
+  <text x="888" y="689" class="label">Offline fixture / CI checks</text>
+  <text x="888" y="709" class="small">Not native browser acceptance</text>
+
+  <text x="42" y="777" class="small">Source boundary: c69b382  •  No real browser, device, or performance claim</text>
+</svg>
