@@ -6,10 +6,11 @@ The repository also contains an experimental Chrome/Firefox keyboard-focus
 preview. It is not a finished or browser-verified extension. The pure core API
 remains the supported package interface.
 
-See the [architecture and runtime boundaries](docs/architecture.md) for the
-supported core, experimental preview, and distribution diagram.
-See the [Unicode ranking benchmark](benchmarks/unicode-ranking-2027-01-02/RANKING_BENCHMARK.md) for measured pure-core latency and limitations.
-See the [query-preparation optimization benchmark](benchmarks/query-preparation-2027-01-02/RANKING_OPTIMIZATION.md) for the measured follow-up and raw results.
+The following evidence is in the reviewed source repository, not the npm archive:
+
+- [Architecture and runtime boundaries](https://github.com/ziuus/Pounce/blob/245c52678b116e2558c3f13c9b9aa7505ee56278/docs/architecture.md) for the supported core, experimental preview, and distribution diagram.
+- [Unicode ranking benchmark](https://github.com/ziuus/Pounce/blob/245c52678b116e2558c3f13c9b9aa7505ee56278/benchmarks/unicode-ranking-2027-01-02/RANKING_BENCHMARK.md) for measured pure-core latency and limitations.
+- [Query-preparation optimization benchmark](https://github.com/ziuus/Pounce/blob/245c52678b116e2558c3f13c9b9aa7505ee56278/benchmarks/query-preparation-2027-01-02/RANKING_OPTIMIZATION.md) for the measured follow-up and raw results.
 
 > Building this in the open — if it saves you time, a star helps others find it.
 > Found a bug, or have an idea? [Open an issue](https://github.com/ziuus/Pounce/issues).
