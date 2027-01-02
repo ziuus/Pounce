@@ -150,3 +150,24 @@ test("untrusted input cannot change the ranked query and hidden search result ca
   assert.ok(f.opened());assert.match(f.byId("pounce-status").textContent??"",/changed/);assert.equal(f.clicks(),0);
   f.action("Escape");
 });
+
+test("compiled previews search multilingual labels and focus only the intended control", () => {
+  for (const browser of ["chrome", "firefox"] as const) {
+    const f = fixture('<button type="button" id="bath">കുളി</button>' +
+      '<button type="button" id="bird">കിളി</button><a id="cafe" href="/cafe">Café</a>', browser);
+    f.send();
+    f.type("pounce-search", "കിളി");
+    assert.deepEqual(f.results(), ["1 കിളി"]);
+    f.action("Enter");
+    assert.equal(f.active(), f.document.querySelector("#bird"));
+    assert.equal(f.opened(), false);
+    f.send();
+    f.type("pounce-search", "CAFE\u0301");
+    assert.deepEqual(f.results(), ["1 Café"]);
+    f.action("Enter");
+    assert.equal(f.active(), f.document.querySelector("#cafe"));
+    assert.equal(f.opened(), false);
+    assert.equal(f.clicks(), 0);
+    assert.equal(f.network(), 0);
+  }
+});

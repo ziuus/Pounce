@@ -276,3 +276,41 @@ test("hidden targets do not consume hints", () => {
 test("assigns no hints to an empty result", () => {
   assert.deepEqual(assignHints([]), []);
 });
+
+test("retains Malayalam vowel marks for exact and prefix ranking", () => {
+  const targets: Target[] = [
+    { id: "bath", label: "കുളി", proximity: 1 },
+    { id: "bird", label: "കിളി", proximity: 20 },
+    { id: "nest", label: "കിളിക്കൂട്", proximity: 30 },
+  ];
+  const results = searchTargets(targets, "കിളി");
+  assert.deepEqual(ids(results), ["bird", "nest"]);
+  assert.deepEqual(results.map(({ matchTier, hint }) => [matchTier, hint]), [["exact", "1"], ["prefix", "2"]]);
+  assert.deepEqual(ids(searchTargets(targets, "കി")), ["bird", "nest"]);
+  assert.deepEqual(ids(searchTargets(targets, "കു")), ["bath"]);
+});
+
+test("matches canonical Unicode equivalents without folding different accents", () => {
+  const targets: Target[] = [
+    { id: "plain", label: "Cafe", proximity: 1 },
+    { id: "grave", label: "Cafè", proximity: 2 },
+    { id: "acute", label: "Café", proximity: 20 },
+    { id: "decomposed", label: "Cafe\u0301 menu", proximity: 30 },
+  ];
+  const results = searchTargets(targets, "  CAFE\u0301  ");
+  assert.deepEqual(ids(results), ["acute", "decomposed"]);
+  assert.equal(results[0]?.matchTier, "exact");
+  assert.equal(results[1]?.target.label, "Cafe\u0301 menu");
+  assert.deepEqual(ids(searchTargets(targets, "Cafè")), ["grave"]);
+});
+
+test("fuzzy matching compares supplementary Unicode characters rather than UTF-16 halves", () => {
+  const targets: Target[] = [
+    { id: "different", label: "吉 野 田", proximity: 1 },
+    { id: "ordered", label: "𠮷 野 田", proximity: 20 },
+    { id: "reversed", label: "田 野 𠮷", proximity: 30 },
+  ];
+  const results = searchTargets(targets, "𠮷田");
+  assert.deepEqual(ids(results), ["ordered"]);
+  assert.equal(results[0]?.matchTier, "fuzzy");
+});

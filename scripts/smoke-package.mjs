@@ -48,7 +48,14 @@ assert.equal(result[0].usageCount,3);
 const many=searchTargets(Array.from({length:12},(_,i)=>({id:String(i),label:'Item'})),'item');
 assert.deepEqual(many.map(item=>item.hint),Array.from({length:12},(_,i)=>String(i+1).padStart(2,'0')));
 assert.equal(new Set(many.map(item=>item.hint)).size,12);
-console.log('Installed ESM import and fixed-width hints passed.');
+const multilingual=searchTargets(
+  [{id:'bath',label:'കുളി',primaryAction:true},{id:'bird',label:'കിളി'}], 'കിളി');
+assert.deepEqual(multilingual.map(item=>item.target.id), ['bird']);
+const canonical=searchTargets([{id:'plain',label:'Cafe'},{id:'accent',label:'Café'}], 'CAFE\\u0301');
+assert.deepEqual(canonical.map(item=>item.target.id), ['accent']);
+const fuzzy=searchTargets([{id:'different',label:'吉 野 田'},{id:'ordered',label:'𠮷 野 田'}], '𠮷田');
+assert.deepEqual(fuzzy.map(item=>[item.target.id,item.matchTier]), [['ordered','fuzzy']]);
+console.log('Installed ESM import, fixed-width hints and Unicode matching passed.');
 `);
   execFileSync(process.execPath,[join(scratch,'consumer.mjs')],{cwd:scratch,stdio:'inherit'});
 

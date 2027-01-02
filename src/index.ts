@@ -33,11 +33,13 @@ const MATCH_TIER_ORDER: Record<MatchTier, number> = {
 };
 
 function normalize(value: string): string {
-  return value.trim().replace(/\s+/g, " ").toLowerCase();
+  return value.normalize("NFC").trim().replace(/\s+/g, " ").toLowerCase().normalize("NFC");
 }
 
 function tokens(value: string): string[] {
-  return value.match(/[\p{L}\p{N}]+/gu) ?? [];
+  // Combining marks carry meaning in many scripts; splitting on them can
+  // turn distinct visible words into the same exact token sequence.
+  return value.match(/[\p{L}\p{N}][\p{L}\p{N}\p{M}]*/gu) ?? [];
 }
 
 function compact(value: string): string {
@@ -45,12 +47,18 @@ function compact(value: string): string {
 }
 
 function containsInOrder(text: string, query: string): boolean {
+  // Keep each letter/number and its attached marks together. Matching
+  // UTF-16 halves loses supplementary characters; matching loose marks
+  // would borrow a vowel sign from a different letter in a word.
+  const wordCharacters = (value: string) => value.match(/[\p{L}\p{N}]\p{M}*/gu) ?? [];
+  const queryCharacters = wordCharacters(query);
+  if (queryCharacters.length < 2) return false;
   let queryIndex = 0;
 
-  for (const character of text) {
-    if (character === query[queryIndex]) {
+  for (const character of wordCharacters(text)) {
+    if (character === queryCharacters[queryIndex]) {
       queryIndex += 1;
-      if (queryIndex === query.length) {
+      if (queryIndex === queryCharacters.length) {
         return true;
       }
     }
@@ -89,10 +97,7 @@ function getMatchTier(label: string, query: string): MatchTier | undefined {
     return "substring";
   }
 
-  if (
-    compactQuery.length > 1 &&
-    containsInOrder(compactLabel, compactQuery)
-  ) {
+  if (containsInOrder(compactLabel, compactQuery)) {
     return "fuzzy";
   }
 

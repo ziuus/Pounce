@@ -9,7 +9,11 @@ DOM or browser APIs.
 Each target has a stable `id`, a display `label`, and ranking metadata:
 `primaryAction`, `proximity`, `hidden`, and its original input order. Usage
 history is supplied separately as a map from target id to pick count. Labels
-and queries are trimmed, whitespace-collapsed, and matched case-insensitively.
+and queries are NFC-normalized, trimmed, whitespace-collapsed, and matched
+case-insensitively. Combining marks attached to word characters are preserved,
+so distinct vowel signs and accents are not folded together. Fuzzy matching
+compares Unicode letters/numbers with their attached combining marks, not
+UTF-16 code units or detached vowel marks.
 
 ## Ranking
 
