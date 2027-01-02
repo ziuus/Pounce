@@ -1,0 +1,6552 @@
+{
+  "source": {
+    "reference": {
+      "tree": "d03ca116b6afeb8c0029a6525b665e0b8f6211a5",
+      "blob": "bac92c0c09876134376b7f6323a359f1843de0c6",
+      "js": "703180aefd629b8e29361b82844a5c77f76c315ab1b73ead60863e1e54e24041"
+    },
+    "candidate": {
+      "tree": "local-uncommitted-candidate",
+      "blob": "96db90514501e4ad9895cc926fe9ab88687de27d",
+      "js": "27f5a1020ad6bd6744d686627e9004caf62806408c58b701e013d6b7bb15b0cf"
+    }
+  },
+  "environment": {
+    "node": "v24.24.0",
+    "v8": "13.6.233.17-node.66",
+    "platform": "linux",
+    "kernel": "6.18.64",
+    "arch": "x64",
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "logical_processors_reported": 9,
+    "available_parallelism": 9,
+    "compiler": "cached TypeScript 5.7.3",
+    "timestamp_utc": "2027-01-02T07:23:33.656Z"
+  },
+  "method": {
+    "seed": "0x7e570a21",
+    "sizes": [
+      50,
+      250,
+      1000,
+      5000
+    ],
+    "queries": [
+      {
+        "id": "exact-en",
+        "text": "Settings"
+      },
+      {
+        "id": "prefix-en",
+        "text": "set"
+      },
+      {
+        "id": "fuzzy-en",
+        "text": "sng"
+      },
+      {
+        "id": "canonical-accent",
+        "text": "  CAFÉ  "
+      },
+      {
+        "id": "malayalam-vowel",
+        "text": "കിളി"
+      },
+      {
+        "id": "no-match",
+        "text": "zzqxv"
+      }
+    ],
+    "warmup_pairs_per_cell": 12,
+    "measured_pairs_per_cell": 40,
+    "clock": "process.hrtime.bigint",
+    "quantile": "nearest rank",
+    "paired_order": "AB/BA alternates per cell; deterministic shuffled cell order each round",
+    "timed": "only rankTargets invocation; result verification outside timer",
+    "controls": "same independent corrected finite-vocabulary tier table and independent order comparator; small expected Unicode fixtures and refactor edge equivalences",
+    "fictional": true,
+    "shared_host": true
+  },
+  "results": [
+    {
+      "size": 50,
+      "query": "exact-en",
+      "text": "Settings",
+      "visible_targets": 49,
+      "result_count": {
+        "reference": 8,
+        "candidate": 8
+      },
+      "reference": {
+        "p50_ms": 0.060878,
+        "p95_ms": 0.130556,
+        "min_ms": 0.05308,
+        "max_ms": 2.192613
+      },
+      "candidate": {
+        "p50_ms": 0.032189,
+        "p95_ms": 0.064896,
+        "min_ms": 0.027687,
+        "max_ms": 0.210375
+      },
+      "paired_delta": {
+        "p50_ms": -0.027035,
+        "p95_ms": 0.010062999999999996,
+        "min_ms": -2.154437,
+        "max_ms": 0.12396800000000001
+      },
+      "raw": [
+        {
+          "round": 0,
+          "order": "reference→candidate",
+          "reference": 0.056967,
+          "candidate": 0.030126
+        },
+        {
+          "round": 1,
+          "order": "candidate→reference",
+          "candidate": 0.034332,
+          "reference": 0.055747
+        },
+        {
+          "round": 2,
+          "order": "reference→candidate",
+          "reference": 0.062451,
+          "candidate": 0.030914
+        },
+        {
+          "round": 3,
+          "order": "candidate→reference",
+          "candidate": 0.029545,
+          "reference": 0.055019
+        },
+        {
+          "round": 4,
+          "order": "reference→candidate",
+          "reference": 0.0569,
+          "candidate": 0.029865
+        },
+        {
+          "round": 5,
+          "order": "candidate→reference",
+          "candidate": 0.043907,
+          "reference": 0.13467
+        },
+        {
+          "round": 6,
+          "order": "reference→candidate",
+          "reference": 0.05989,
+          "candidate": 0.030511
+        },
+        {
+          "round": 7,
+          "order": "candidate→reference",
+          "candidate": 0.039098,
+          "reference": 0.057825
+        },
+        {
+          "round": 8,
+          "order": "reference→candidate",
+          "reference": 0.066623,
+          "candidate": 0.028036
+        },
+        {
+          "round": 9,
+          "order": "candidate→reference",
+          "candidate": 0.03203,
+          "reference": 0.06113
+        },
+        {
+          "round": 10,
+          "order": "reference→candidate",
+          "reference": 2.192613,
+          "candidate": 0.038176
+        },
+        {
+          "round": 11,
+          "order": "candidate→reference",
+          "candidate": 0.036009,
+          "reference": 0.061241
+        },
+        {
+          "round": 12,
+          "order": "reference→candidate",
+          "reference": 0.061799,
+          "candidate": 0.031254
+        },
+        {
+          "round": 13,
+          "order": "candidate→reference",
+          "candidate": 0.034536,
+          "reference": 0.060878
+        },
+        {
+          "round": 14,
+          "order": "reference→candidate",
+          "reference": 0.086407,
+          "candidate": 0.210375
+        },
+        {
+          "round": 15,
+          "order": "candidate→reference",
+          "candidate": 0.036721,
+          "reference": 0.060487
+        },
+        {
+          "round": 16,
+          "order": "reference→candidate",
+          "reference": 0.090277,
+          "candidate": 0.032189
+        },
+        {
+          "round": 17,
+          "order": "candidate→reference",
+          "candidate": 0.033429,
+          "reference": 0.056104
+        },
+        {
+          "round": 18,
+          "order": "reference→candidate",
+          "reference": 0.064577,
+          "candidate": 0.032592
+        },
+        {
+          "round": 19,
+          "order": "candidate→reference",
+          "candidate": 0.08788,
+          "reference": 0.067513
+        },
+        {
+          "round": 20,
+          "order": "reference→candidate",
+          "reference": 0.062551,
+          "candidate": 0.031945
+        },
+        {
+          "round": 21,
+          "order": "candidate→reference",
+          "candidate": 0.042364,
+          "reference": 0.070652
+        },
+        {
+          "round": 22,
+          "order": "reference→candidate",
+          "reference": 0.059116,
+          "candidate": 0.029445
+        },
+        {
+          "round": 23,
+          "order": "candidate→reference",
+          "candidate": 0.029079,
+          "reference": 0.053338
+        },
+        {
+          "round": 24,
+          "order": "reference→candidate",
+          "reference": 0.062259,
+          "candidate": 0.031403
+        },
+        {
+          "round": 25,
+          "order": "candidate→reference",
+          "candidate": 0.052946,
+          "reference": 0.085142
+        },
+        {
+          "round": 26,
+          "order": "reference→candidate",
+          "reference": 0.130556,
+          "candidate": 0.030234
+        },
+        {
+          "round": 27,
+          "order": "candidate→reference",
+          "candidate": 0.047024,
+          "reference": 0.055207
+        },
+        {
+          "round": 28,
+          "order": "reference→candidate",
+          "reference": 0.080969,
+          "candidate": 0.030745
+        },
+        {
+          "round": 29,
+          "order": "candidate→reference",
+          "candidate": 0.028561,
+          "reference": 0.078015
+        },
+        {
+          "round": 30,
+          "order": "reference→candidate",
+          "reference": 0.056309,
+          "candidate": 0.030638
+        },
+        {
+          "round": 31,
+          "order": "candidate→reference",
+          "candidate": 0.064896,
+          "reference": 0.054833
+        },
+        {
+          "round": 32,
+          "order": "reference→candidate",
+          "reference": 0.071815,
+          "candidate": 0.033148
+        },
+        {
+          "round": 33,
+          "order": "candidate→reference",
+          "candidate": 0.033502,
+          "reference": 0.056626
+        },
+        {
+          "round": 34,
+          "order": "reference→candidate",
+          "reference": 0.053947,
+          "candidate": 0.028821
+        },
+        {
+          "round": 35,
+          "order": "candidate→reference",
+          "candidate": 0.046825,
+          "reference": 0.056321
+        },
+        {
+          "round": 36,
+          "order": "reference→candidate",
+          "reference": 0.05308,
+          "candidate": 0.027687
+        },
+        {
+          "round": 37,
+          "order": "candidate→reference",
+          "candidate": 0.032923,
+          "reference": 0.056131
+        },
+        {
+          "round": 38,
+          "order": "reference→candidate",
+          "reference": 0.062604,
+          "candidate": 0.029645
+        },
+        {
+          "round": 39,
+          "order": "candidate→reference",
+          "candidate": 0.051224,
+          "reference": 0.059986
+        }
+      ]
+    },
+    {
+      "size": 50,
+      "query": "prefix-en",
+      "text": "set",
+      "visible_targets": 49,
+      "result_count": {
+        "reference": 14,
+        "candidate": 14
+      },
+      "reference": {
+        "p50_ms": 0.056469,
+        "p95_ms": 0.085051,
+        "min_ms": 0.049876,
+        "max_ms": 0.39346
+      },
+      "candidate": {
+        "p50_ms": 0.033314,
+        "p95_ms": 0.057148,
+        "min_ms": 0.029156,
+        "max_ms": 0.147062
+      },
+      "paired_delta": {
+        "p50_ms": -0.022919999999999996,
+        "p95_ms": -0.0006670000000000009,
+        "min_ms": -0.358944,
+        "max_ms": 0.097186
+      },
+      "raw": [
+        {
+          "round": 0,
+          "order": "candidate→reference",
+          "candidate": 0.031353,
+          "reference": 0.051561
+        },
+        {
+          "round": 1,
+          "order": "reference→candidate",
+          "reference": 0.057249,
+          "candidate": 0.033834
+        },
+        {
+          "round": 2,
+          "order": "candidate→reference",
+          "candidate": 0.035678,
+          "reference": 0.055869
+        },
+        {
+          "round": 3,
+          "order": "reference→candidate",
+          "reference": 0.056919,
+          "candidate": 0.035528
+        },
+        {
+          "round": 4,
+          "order": "candidate→reference",
+          "candidate": 0.090874,
+          "reference": 0.051673
+        },
+        {
+          "round": 5,
+          "order": "reference→candidate",
+          "reference": 0.05252,
+          "candidate": 0.029767
+        },
+        {
+          "round": 6,
+          "order": "candidate→reference",
+          "candidate": 0.055914,
+          "reference": 0.09341
+        },
+        {
+          "round": 7,
+          "order": "reference→candidate",
+          "reference": 0.049899,
+          "candidate": 0.032365
+        },
+        {
+          "round": 8,
+          "order": "candidate→reference",
+          "candidate": 0.032713,
+          "reference": 0.051908
+        },
+        {
+          "round": 9,
+          "order": "reference→candidate",
+          "reference": 0.057732,
+          "candidate": 0.032761
+        },
+        {
+          "round": 10,
+          "order": "candidate→reference",
+          "candidate": 0.057148,
+          "reference": 0.057815
+        },
+        {
+          "round": 11,
+          "order": "reference→candidate",
+          "reference": 0.060203,
+          "candidate": 0.030062
+        },
+        {
+          "round": 12,
+          "order": "candidate→reference",
+          "candidate": 0.032349,
+          "reference": 0.055269
+        },
+        {
+          "round": 13,
+          "order": "reference→candidate",
+          "reference": 0.053059,
+          "candidate": 0.03013
+        },
+        {
+          "round": 14,
+          "order": "candidate→reference",
+          "candidate": 0.038882,
+          "reference": 0.054361
+        },
+        {
+          "round": 15,
+          "order": "reference→candidate",
+          "reference": 0.061235,
+          "candidate": 0.033456
+        },
+        {
+          "round": 16,
+          "order": "candidate→reference",
+          "candidate": 0.034516,
+          "reference": 0.39346
+        },
+        {
+          "round": 17,
+          "order": "reference→candidate",
+          "reference": 0.058915,
+          "candidate": 0.031733
+        },
+        {
+          "round": 18,
+          "order": "candidate→reference",
+          "candidate": 0.040561,
+          "reference": 0.058996
+        },
+        {
+          "round": 19,
+          "order": "reference→candidate",
+          "reference": 0.076389,
+          "candidate": 0.033061
+        },
+        {
+          "round": 20,
+          "order": "candidate→reference",
+          "candidate": 0.052868,
+          "reference": 0.056228
+        },
+        {
+          "round": 21,
+          "order": "reference→candidate",
+          "reference": 0.066983,
+          "candidate": 0.032108
+        },
+        {
+          "round": 22,
+          "order": "candidate→reference",
+          "candidate": 0.047532,
+          "reference": 0.057747
+        },
+        {
+          "round": 23,
+          "order": "reference→candidate",
+          "reference": 0.056469,
+          "candidate": 0.030261
+        },
+        {
+          "round": 24,
+          "order": "candidate→reference",
+          "candidate": 0.029156,
+          "reference": 0.060474
+        },
+        {
+          "round": 25,
+          "order": "reference→candidate",
+          "reference": 0.054358,
+          "candidate": 0.030067
+        },
+        {
+          "round": 26,
+          "order": "candidate→reference",
+          "candidate": 0.034366,
+          "reference": 0.052083
+        },
+        {
+          "round": 27,
+          "order": "reference→candidate",
+          "reference": 0.065372,
+          "candidate": 0.031459
+        },
+        {
+          "round": 28,
+          "order": "candidate→reference",
+          "candidate": 0.034586,
+          "reference": 0.055283
+        },
+        {
+          "round": 29,
+          "order": "reference→candidate",
+          "reference": 0.057943,
+          "candidate": 0.034803
+        },
+        {
+          "round": 30,
+          "order": "candidate→reference",
+          "candidate": 0.029579,
+          "reference": 0.052037
+        },
+        {
+          "round": 31,
+          "order": "reference→candidate",
+          "reference": 0.049876,
+          "candidate": 0.147062
+        },
+        {
+          "round": 32,
+          "order": "candidate→reference",
+          "candidate": 0.033314,
+          "reference": 0.085051
+        },
+        {
+          "round": 33,
+          "order": "reference→candidate",
+          "reference": 0.057292,
+          "candidate": 0.04559
+        },
+        {
+          "round": 34,
+          "order": "candidate→reference",
+          "candidate": 0.043251,
+          "reference": 0.053873
+        },
+        {
+          "round": 35,
+          "order": "reference→candidate",
+          "reference": 0.053243,
+          "candidate": 0.029719
+        },
+        {
+          "round": 36,
+          "order": "candidate→reference",
+          "candidate": 0.029384,
+          "reference": 0.050182
+        },
+        {
+          "round": 37,
+          "order": "reference→candidate",
+          "reference": 0.055398,
+          "candidate": 0.031194
+        },
+        {
+          "round": 38,
+          "order": "candidate→reference",
+          "candidate": 0.034852,
+          "reference": 0.057052
+        },
+        {
+          "round": 39,
+          "order": "reference→candidate",
+          "reference": 0.063411,
+          "candidate": 0.034115
+        }
+      ]
+    },
+    {
+      "size": 50,
+      "query": "fuzzy-en",
+      "text": "sng",
+      "visible_targets": 49,
+      "result_count": {
+        "reference": 14,
+        "candidate": 14
+      },
+      "reference": {
+        "p50_ms": 0.062147,
+        "p95_ms": 1.222458,
+        "min_ms": 0.056691,
+        "max_ms": 3.031405
+      },
+      "candidate": {
+        "p50_ms": 0.037288,
+        "p95_ms": 0.135584,
+        "min_ms": 0.032469,
+        "max_ms": 1.745223
+      },
+      "paired_delta": {
+        "p50_ms": -0.024234,
+        "p95_ms": 0.014252999999999995,
+        "min_ms": -2.966989,
+        "max_ms": 1.683713
+      },
+      "raw": [
+        {
+          "round": 0,
+          "order": "reference→candidate",
+          "reference": 3.031405,
+          "candidate": 0.064416
+        },
+        {
+          "round": 1,
+          "order": "candidate→reference",
+          "candidate": 0.057477,
+          "reference": 0.062147
+        },
+        {
+          "round": 2,
+          "order": "reference→candidate",
+          "reference": 0.060746,
+          "candidate": 0.037678
+        },
+        {
+          "round": 3,
+          "order": "candidate→reference",
+          "candidate": 1.745223,
+          "reference": 0.06151
+        },
+        {
+          "round": 4,
+          "order": "reference→candidate",
+          "reference": 0.069471,
+          "candidate": 0.036915
+        },
+        {
+          "round": 5,
+          "order": "candidate→reference",
+          "candidate": 0.03816,
+          "reference": 0.06196
+        },
+        {
+          "round": 6,
+          "order": "reference→candidate",
+          "reference": 0.060688,
+          "candidate": 1.057818
+        },
+        {
+          "round": 7,
+          "order": "candidate→reference",
+          "candidate": 0.037288,
+          "reference": 0.062751
+        },
+        {
+          "round": 8,
+          "order": "reference→candidate",
+          "reference": 0.073212,
+          "candidate": 0.036289
+        },
+        {
+          "round": 9,
+          "order": "candidate→reference",
+          "candidate": 0.068153,
+          "reference": 0.071364
+        },
+        {
+          "round": 10,
+          "order": "reference→candidate",
+          "reference": 1.086409,
+          "candidate": 0.135584
+        },
+        {
+          "round": 11,
+          "order": "candidate→reference",
+          "candidate": 0.057677,
+          "reference": 0.063459
+        },
+        {
+          "round": 12,
+          "order": "reference→candidate",
+          "reference": 2.190233,
+          "candidate": 0.037376
+        },
+        {
+          "round": 13,
+          "order": "candidate→reference",
+          "candidate": 0.033599,
+          "reference": 0.059033
+        },
+        {
+          "round": 14,
+          "order": "reference→candidate",
+          "reference": 0.21147,
+          "candidate": 0.034923
+        },
+        {
+          "round": 15,
+          "order": "candidate→reference",
+          "candidate": 0.042327,
+          "reference": 0.065065
+        },
+        {
+          "round": 16,
+          "order": "reference→candidate",
+          "reference": 0.072249,
+          "candidate": 0.035919
+        },
+        {
+          "round": 17,
+          "order": "candidate→reference",
+          "candidate": 0.042186,
+          "reference": 1.222458
+        },
+        {
+          "round": 18,
+          "order": "reference→candidate",
+          "reference": 0.061995,
+          "candidate": 0.03431
+        },
+        {
+          "round": 19,
+          "order": "candidate→reference",
+          "candidate": 0.043492,
+          "reference": 0.065268
+        },
+        {
+          "round": 20,
+          "order": "reference→candidate",
+          "reference": 0.063017,
+          "candidate": 0.035109
+        },
+        {
+          "round": 21,
+          "order": "candidate→reference",
+          "candidate": 0.040397,
+          "reference": 0.062341
+        },
+        {
+          "round": 22,
+          "order": "reference→candidate",
+          "reference": 0.057975,
+          "candidate": 0.033894
+        },
+        {
+          "round": 23,
+          "order": "candidate→reference",
+          "candidate": 0.033645,
+          "reference": 0.057366
+        },
+        {
+          "round": 24,
+          "order": "reference→candidate",
+          "reference": 0.063194,
+          "candidate": 0.034268
+        },
+        {
+          "round": 25,
+          "order": "candidate→reference",
+          "candidate": 0.039952,
+          "reference": 0.05973
+        },
+        {
+          "round": 26,
+          "order": "reference→candidate",
+          "reference": 0.057332,
+          "candidate": 0.032469
+        },
+        {
+          "round": 27,
+          "order": "candidate→reference",
+          "candidate": 0.042425,
+          "reference": 0.059052
+        },
+        {
+          "round": 28,
+          "order": "reference→candidate",
+          "reference": 0.062928,
+          "candidate": 0.03438
+        },
+        {
+          "round": 29,
+          "order": "candidate→reference",
+          "candidate": 0.035436,
+          "reference": 0.058417
+        },
+        {
+          "round": 30,
+          "order": "reference→candidate",
+          "reference": 0.060544,
+          "candidate": 0.051393
+        },
+        {
+          "round": 31,
+          "order": "candidate→reference",
+          "candidate": 0.034385,
+          "reference": 0.057681
+        },
+        {
+          "round": 32,
+          "order": "reference→candidate",
+          "reference": 0.268604,
+          "candidate": 0.038869
+        },
+        {
+          "round": 33,
+          "order": "candidate→reference",
+          "candidate": 0.034975,
+          "reference": 0.059209
+        },
+        {
+          "round": 34,
+          "order": "reference→candidate",
+          "reference": 0.088605,
+          "candidate": 0.03347
+        },
+        {
+          "round": 35,
+          "order": "candidate→reference",
+          "candidate": 0.070963,
+          "reference": 0.05671
+        },
+        {
+          "round": 36,
+          "order": "reference→candidate",
+          "reference": 0.058403,
+          "candidate": 0.033798
+        },
+        {
+          "round": 37,
+          "order": "candidate→reference",
+          "candidate": 0.039237,
+          "reference": 0.061546
+        },
+        {
+          "round": 38,
+          "order": "reference→candidate",
+          "reference": 0.066549,
+          "candidate": 0.033907
+        },
+        {
+          "round": 39,
+          "order": "candidate→reference",
+          "candidate": 0.032568,
+          "reference": 0.056691
+        }
+      ]
+    },
+    {
+      "size": 50,
+      "query": "canonical-accent",
+      "text": "  CAFÉ  ",
+      "visible_targets": 49,
+      "result_count": {
+        "reference": 6,
+        "candidate": 6
+      },
+      "reference": {
+        "p50_ms": 0.061593,
+        "p95_ms": 0.988405,
+        "min_ms": 0.052988,
+        "max_ms": 2.293494
+      },
+      "candidate": {
+        "p50_ms": 0.034747,
+        "p95_ms": 0.113611,
+        "min_ms": 0.02843,
+        "max_ms": 2.943144
+      },
+      "paired_delta": {
+        "p50_ms": -0.028160000000000004,
+        "p95_ms": 0.013822000000000008,
+        "min_ms": -2.258018,
+        "max_ms": 2.877327
+      },
+      "raw": [
+        {
+          "round": 0,
+          "order": "candidate→reference",
+          "candidate": 0.094339,
+          "reference": 0.076996
+        },
+        {
+          "round": 1,
+          "order": "reference→candidate",
+          "reference": 0.082822,
+          "candidate": 0.037207
+        },
+        {
+          "round": 2,
+          "order": "candidate→reference",
+          "candidate": 0.03222,
+          "reference": 0.054484
+        },
+        {
+          "round": 3,
+          "order": "reference→candidate",
+          "reference": 0.988405,
+          "candidate": 0.566161
+        },
+        {
+          "round": 4,
+          "order": "candidate→reference",
+          "candidate": 0.031467,
+          "reference": 0.082765
+        },
+        {
+          "round": 5,
+          "order": "reference→candidate",
+          "reference": 0.062896,
+          "candidate": 0.033538
+        },
+        {
+          "round": 6,
+          "order": "candidate→reference",
+          "candidate": 0.041349,
+          "reference": 0.771955
+        },
+        {
+          "round": 7,
+          "order": "reference→candidate",
+          "reference": 0.091341,
+          "candidate": 0.038291
+        },
+        {
+          "round": 8,
+          "order": "candidate→reference",
+          "candidate": 0.034267,
+          "reference": 0.06021
+        },
+        {
+          "round": 9,
+          "order": "reference→candidate",
+          "reference": 0.059001,
+          "candidate": 0.032069
+        },
+        {
+          "round": 10,
+          "order": "candidate→reference",
+          "candidate": 0.113611,
+          "reference": 2.183403
+        },
+        {
+          "round": 11,
+          "order": "reference→candidate",
+          "reference": 0.068643,
+          "candidate": 0.034747
+        },
+        {
+          "round": 12,
+          "order": "candidate→reference",
+          "candidate": 2.943144,
+          "reference": 0.065817
+        },
+        {
+          "round": 13,
+          "order": "reference→candidate",
+          "reference": 0.06193,
+          "candidate": 0.032336
+        },
+        {
+          "round": 14,
+          "order": "candidate→reference",
+          "candidate": 0.036337,
+          "reference": 0.057053
+        },
+        {
+          "round": 15,
+          "order": "reference→candidate",
+          "reference": 0.086164,
+          "candidate": 0.031711
+        },
+        {
+          "round": 16,
+          "order": "candidate→reference",
+          "candidate": 0.041271,
+          "reference": 0.057938
+        },
+        {
+          "round": 17,
+          "order": "reference→candidate",
+          "reference": 0.072969,
+          "candidate": 0.035306
+        },
+        {
+          "round": 18,
+          "order": "candidate→reference",
+          "candidate": 0.039604,
+          "reference": 0.060872
+        },
+        {
+          "round": 19,
+          "order": "reference→candidate",
+          "reference": 0.064348,
+          "candidate": 0.033814
+        },
+        {
+          "round": 20,
+          "order": "candidate→reference",
+          "candidate": 0.037677,
+          "reference": 0.061593
+        },
+        {
+          "round": 21,
+          "order": "reference→candidate",
+          "reference": 0.062613,
+          "candidate": 0.030792
+        },
+        {
+          "round": 22,
+          "order": "candidate→reference",
+          "candidate": 0.035759,
+          "reference": 0.054718
+        },
+        {
+          "round": 23,
+          "order": "reference→candidate",
+          "reference": 0.059754,
+          "candidate": 0.030351
+        },
+        {
+          "round": 24,
+          "order": "candidate→reference",
+          "candidate": 0.043853,
+          "reference": 0.058516
+        },
+        {
+          "round": 25,
+          "order": "reference→candidate",
+          "reference": 0.06545,
+          "candidate": 0.03129
+        },
+        {
+          "round": 26,
+          "order": "candidate→reference",
+          "candidate": 0.030679,
+          "reference": 0.055719
+        },
+        {
+          "round": 27,
+          "order": "reference→candidate",
+          "reference": 0.062102,
+          "candidate": 0.030893
+        },
+        {
+          "round": 28,
+          "order": "candidate→reference",
+          "candidate": 0.035476,
+          "reference": 2.293494
+        },
+        {
+          "round": 29,
+          "order": "reference→candidate",
+          "reference": 0.061031,
+          "candidate": 0.032871
+        },
+        {
+          "round": 30,
+          "order": "candidate→reference",
+          "candidate": 0.038987,
+          "reference": 0.054284
+        },
+        {
+          "round": 31,
+          "order": "reference→candidate",
+          "reference": 0.052988,
+          "candidate": 0.029379
+        },
+        {
+          "round": 32,
+          "order": "candidate→reference",
+          "candidate": 0.030911,
+          "reference": 0.055415
+        },
+        {
+          "round": 33,
+          "order": "reference→candidate",
+          "reference": 0.06336,
+          "candidate": 0.034825
+        },
+        {
+          "round": 34,
+          "order": "candidate→reference",
+          "candidate": 0.050621,
+          "reference": 0.059101
+        },
+        {
+          "round": 35,
+          "order": "reference→candidate",
+          "reference": 0.05719,
+          "candidate": 0.071012
+        },
+        {
+          "round": 36,
+          "order": "candidate→reference",
+          "candidate": 0.031285,
+          "reference": 0.055942
+        },
+        {
+          "round": 37,
+          "order": "reference→candidate",
+          "reference": 0.056524,
+          "candidate": 0.02843
+        },
+        {
+          "round": 38,
+          "order": "candidate→reference",
+          "candidate": 0.033242,
+          "reference": 0.056714
+        },
+        {
+          "round": 39,
+          "order": "reference→candidate",
+          "reference": 0.067447,
+          "candidate": 0.035817
+        }
+      ]
+    },
+    {
+      "size": 50,
+      "query": "malayalam-vowel",
+      "text": "കിളി",
+      "visible_targets": 49,
+      "result_count": {
+        "reference": 5,
+        "candidate": 5
+      },
+      "reference": {
+        "p50_ms": 0.070967,
+        "p95_ms": 0.106056,
+        "min_ms": 0.066974,
+        "max_ms": 0.368488
+      },
+      "candidate": {
+        "p50_ms": 0.0332,
+        "p95_ms": 0.055357,
+        "min_ms": 0.029149,
+        "max_ms": 0.099982
+      },
+      "paired_delta": {
+        "p50_ms": -0.039655,
+        "p95_ms": -0.030676000000000002,
+        "min_ms": -0.313131,
+        "max_ms": 0.030408000000000004
+      },
+      "raw": [
+        {
+          "round": 0,
+          "order": "reference→candidate",
+          "reference": 0.086107,
+          "candidate": 0.030458
+        },
+        {
+          "round": 1,
+          "order": "candidate→reference",
+          "candidate": 0.036784,
+          "reference": 0.069619
+        },
+        {
+          "round": 2,
+          "order": "reference→candidate",
+          "reference": 0.066974,
+          "candidate": 0.029841
+        },
+        {
+          "round": 3,
+          "order": "candidate→reference",
+          "candidate": 0.031568,
+          "reference": 0.067744
+        },
+        {
+          "round": 4,
+          "order": "reference→candidate",
+          "reference": 0.074393,
+          "candidate": 0.032559
+        },
+        {
+          "round": 5,
+          "order": "candidate→reference",
+          "candidate": 0.032101,
+          "reference": 0.08997
+        },
+        {
+          "round": 6,
+          "order": "reference→candidate",
+          "reference": 0.083518,
+          "candidate": 0.034276
+        },
+        {
+          "round": 7,
+          "order": "candidate→reference",
+          "candidate": 0.047844,
+          "reference": 0.106056
+        },
+        {
+          "round": 8,
+          "order": "reference→candidate",
+          "reference": 0.081434,
+          "candidate": 0.033269
+        },
+        {
+          "round": 9,
+          "order": "candidate→reference",
+          "candidate": 0.031407,
+          "reference": 0.080136
+        },
+        {
+          "round": 10,
+          "order": "reference→candidate",
+          "reference": 0.083127,
+          "candidate": 0.033498
+        },
+        {
+          "round": 11,
+          "order": "candidate→reference",
+          "candidate": 0.040291,
+          "reference": 0.070967
+        },
+        {
+          "round": 12,
+          "order": "reference→candidate",
+          "reference": 0.078717,
+          "candidate": 0.029198
+        },
+        {
+          "round": 13,
+          "order": "candidate→reference",
+          "candidate": 0.036777,
+          "reference": 0.069258
+        },
+        {
+          "round": 14,
+          "order": "reference→candidate",
+          "reference": 0.071981,
+          "candidate": 0.031482
+        },
+        {
+          "round": 15,
+          "order": "candidate→reference",
+          "candidate": 0.055357,
+          "reference": 0.368488
+        },
+        {
+          "round": 16,
+          "order": "reference→candidate",
+          "reference": 0.07649,
+          "candidate": 0.033462
+        },
+        {
+          "round": 17,
+          "order": "candidate→reference",
+          "candidate": 0.040311,
+          "reference": 0.076979
+        },
+        {
+          "round": 18,
+          "order": "reference→candidate",
+          "reference": 0.08331,
+          "candidate": 0.0332
+        },
+        {
+          "round": 19,
+          "order": "candidate→reference",
+          "candidate": 0.036111,
+          "reference": 0.068262
+        },
+        {
+          "round": 20,
+          "order": "reference→candidate",
+          "reference": 0.076164,
+          "candidate": 0.031656
+        },
+        {
+          "round": 21,
+          "order": "candidate→reference",
+          "candidate": 0.036307,
+          "reference": 0.069854
+        },
+        {
+          "round": 22,
+          "order": "reference→candidate",
+          "reference": 0.069037,
+          "candidate": 0.030345
+        },
+        {
+          "round": 23,
+          "order": "candidate→reference",
+          "candidate": 0.032588,
+          "reference": 0.069125
+        },
+        {
+          "round": 24,
+          "order": "reference→candidate",
+          "reference": 0.073899,
+          "candidate": 0.030387
+        },
+        {
+          "round": 25,
+          "order": "candidate→reference",
+          "candidate": 0.035462,
+          "reference": 0.069463
+        },
+        {
+          "round": 26,
+          "order": "reference→candidate",
+          "reference": 0.069574,
+          "candidate": 0.099982
+        },
+        {
+          "round": 27,
+          "order": "candidate→reference",
+          "candidate": 0.040355,
+          "reference": 0.067098
+        },
+        {
+          "round": 28,
+          "order": "reference→candidate",
+          "reference": 0.199505,
+          "candidate": 0.062692
+        },
+        {
+          "round": 29,
+          "order": "candidate→reference",
+          "candidate": 0.032769,
+          "reference": 0.06996
+        },
+        {
+          "round": 30,
+          "order": "reference→candidate",
+          "reference": 0.07361,
+          "candidate": 0.030154
+        },
+        {
+          "round": 31,
+          "order": "candidate→reference",
+          "candidate": 0.033459,
+          "reference": 0.06749
+        },
+        {
+          "round": 32,
+          "order": "reference→candidate",
+          "reference": 0.068196,
+          "candidate": 0.030438
+        },
+        {
+          "round": 33,
+          "order": "candidate→reference",
+          "candidate": 0.034822,
+          "reference": 0.070652
+        },
+        {
+          "round": 34,
+          "order": "reference→candidate",
+          "reference": 0.068172,
+          "candidate": 0.029633
+        },
+        {
+          "round": 35,
+          "order": "candidate→reference",
+          "candidate": 0.03488,
+          "reference": 0.070183
+        },
+        {
+          "round": 36,
+          "order": "reference→candidate",
+          "reference": 0.068804,
+          "candidate": 0.029149
+        },
+        {
+          "round": 37,
+          "order": "candidate→reference",
+          "candidate": 0.035424,
+          "reference": 0.089626
+        },
+        {
+          "round": 38,
+          "order": "reference→candidate",
+          "reference": 0.07281,
+          "candidate": 0.030052
+        },
+        {
+          "round": 39,
+          "order": "candidate→reference",
+          "candidate": 0.032425,
+          "reference": 0.069122
+        }
+      ]
+    },
+    {
+      "size": 50,
+      "query": "no-match",
+      "text": "zzqxv",
+      "visible_targets": 49,
+      "result_count": {
+        "reference": 0,
+        "candidate": 0
+      },
+      "reference": {
+        "p50_ms": 0.058548,
+        "p95_ms": 0.184598,
+        "min_ms": 0.053741,
+        "max_ms": 1.257228
+      },
+      "candidate": {
+        "p50_ms": 0.031612,
+        "p95_ms": 0.052794,
+        "min_ms": 0.028239,
+        "max_ms": 0.182679
+      },
+      "paired_delta": {
+        "p50_ms": -0.027353000000000002,
+        "p95_ms": -0.0025019999999999973,
+        "min_ms": -1.221713,
+        "max_ms": 0.125055
+      },
+      "raw": [
+        {
+          "round": 0,
+          "order": "candidate→reference",
+          "candidate": 0.034574,
+          "reference": 0.055169
+        },
+        {
+          "round": 1,
+          "order": "reference→candidate",
+          "reference": 0.063296,
+          "candidate": 0.048385
+        },
+        {
+          "round": 2,
+          "order": "candidate→reference",
+          "candidate": 0.035608,
+          "reference": 0.074481
+        },
+        {
+          "round": 3,
+          "order": "reference→candidate",
+          "reference": 0.057624,
+          "candidate": 0.182679
+        },
+        {
+          "round": 4,
+          "order": "candidate→reference",
+          "candidate": 0.032268,
+          "reference": 0.059045
+        },
+        {
+          "round": 5,
+          "order": "reference→candidate",
+          "reference": 0.058176,
+          "candidate": 0.030015
+        },
+        {
+          "round": 6,
+          "order": "candidate→reference",
+          "candidate": 0.035515,
+          "reference": 1.257228
+        },
+        {
+          "round": 7,
+          "order": "reference→candidate",
+          "reference": 0.072554,
+          "candidate": 0.033202
+        },
+        {
+          "round": 8,
+          "order": "candidate→reference",
+          "candidate": 0.036718,
+          "reference": 0.089343
+        },
+        {
+          "round": 9,
+          "order": "reference→candidate",
+          "reference": 0.062401,
+          "candidate": 0.031612
+        },
+        {
+          "round": 10,
+          "order": "candidate→reference",
+          "candidate": 0.03584,
+          "reference": 0.065204
+        },
+        {
+          "round": 11,
+          "order": "reference→candidate",
+          "reference": 0.05634,
+          "candidate": 0.03097
+        },
+        {
+          "round": 12,
+          "order": "candidate→reference",
+          "candidate": 0.03117,
+          "reference": 0.056979
+        },
+        {
+          "round": 13,
+          "order": "reference→candidate",
+          "reference": 0.056192,
+          "candidate": 0.029611
+        },
+        {
+          "round": 14,
+          "order": "candidate→reference",
+          "candidate": 0.129969,
+          "reference": 0.062819
+        },
+        {
+          "round": 15,
+          "order": "reference→candidate",
+          "reference": 0.066177,
+          "candidate": 0.032703
+        },
+        {
+          "round": 16,
+          "order": "candidate→reference",
+          "candidate": 0.033302,
+          "reference": 0.184598
+        },
+        {
+          "round": 17,
+          "order": "reference→candidate",
+          "reference": 0.089977,
+          "candidate": 0.03452
+        },
+        {
+          "round": 18,
+          "order": "candidate→reference",
+          "candidate": 0.034718,
+          "reference": 0.061736
+        },
+        {
+          "round": 19,
+          "order": "reference→candidate",
+          "reference": 0.054601,
+          "candidate": 0.028964
+        },
+        {
+          "round": 20,
+          "order": "candidate→reference",
+          "candidate": 0.033037,
+          "reference": 0.079508
+        },
+        {
+          "round": 21,
+          "order": "reference→candidate",
+          "reference": 0.056095,
+          "candidate": 0.028828
+        },
+        {
+          "round": 22,
+          "order": "candidate→reference",
+          "candidate": 0.032929,
+          "reference": 0.083181
+        },
+        {
+          "round": 23,
+          "order": "reference→candidate",
+          "reference": 0.12987,
+          "candidate": 0.052297
+        },
+        {
+          "round": 24,
+          "order": "candidate→reference",
+          "candidate": 0.033974,
+          "reference": 0.058391
+        },
+        {
+          "round": 25,
+          "order": "reference→candidate",
+          "reference": 0.056697,
+          "candidate": 0.028239
+        },
+        {
+          "round": 26,
+          "order": "candidate→reference",
+          "candidate": 0.030179,
+          "reference": 0.056759
+        },
+        {
+          "round": 27,
+          "order": "reference→candidate",
+          "reference": 0.064682,
+          "candidate": 0.029731
+        },
+        {
+          "round": 28,
+          "order": "candidate→reference",
+          "candidate": 0.029036,
+          "reference": 0.055941
+        },
+        {
+          "round": 29,
+          "order": "reference→candidate",
+          "reference": 0.059596,
+          "candidate": 0.031222
+        },
+        {
+          "round": 30,
+          "order": "candidate→reference",
+          "candidate": 0.029728,
+          "reference": 0.053741
+        },
+        {
+          "round": 31,
+          "order": "reference→candidate",
+          "reference": 0.055985,
+          "candidate": 0.029146
+        },
+        {
+          "round": 32,
+          "order": "candidate→reference",
+          "candidate": 0.03081,
+          "reference": 0.056845
+        },
+        {
+          "round": 33,
+          "order": "reference→candidate",
+          "reference": 0.056793,
+          "candidate": 0.02944
+        },
+        {
+          "round": 34,
+          "order": "candidate→reference",
+          "candidate": 0.029523,
+          "reference": 0.056731
+        },
+        {
+          "round": 35,
+          "order": "reference→candidate",
+          "reference": 0.055296,
+          "candidate": 0.052794
+        },
+        {
+          "round": 36,
+          "order": "candidate→reference",
+          "candidate": 0.029733,
+          "reference": 0.256755
+        },
+        {
+          "round": 37,
+          "order": "reference→candidate",
+          "reference": 0.058548,
+          "candidate": 0.029301
+        },
+        {
+          "round": 38,
+          "order": "candidate→reference",
+          "candidate": 0.050926,
+          "reference": 0.061787
+        },
+        {
+          "round": 39,
+          "order": "reference→candidate",
+          "reference": 0.056534,
+          "candidate": 0.028501
+        }
+      ]
+    },
+    {
+      "size": 250,
+      "query": "exact-en",
+      "text": "Settings",
+      "visible_targets": 237,
+      "result_count": {
+        "reference": 31,
+        "candidate": 31
+      },
+      "reference": {
+        "p50_ms": 0.302701,
+        "p95_ms": 2.24181,
+        "min_ms": 0.257359,
+        "max_ms": 2.440355
+      },
+      "candidate": {
+        "p50_ms": 0.143176,
+        "p95_ms": 0.427917,
+        "min_ms": 0.129607,
+        "max_ms": 1.073051
+      },
+      "paired_delta": {
+        "p50_ms": -0.15992399999999998,
+        "p95_ms": -0.08932600000000002,
+        "min_ms": -2.177332,
+        "max_ms": 0.787238
+      },
+      "raw": [
+        {
+          "round": 0,
+          "order": "reference→candidate",
+          "reference": 0.257359,
+          "candidate": 0.133697
+        },
+        {
+          "round": 1,
+          "order": "candidate→reference",
+          "candidate": 0.129607,
+          "reference": 2.306939
+        },
+        {
+          "round": 2,
+          "order": "reference→candidate",
+          "reference": 0.665731,
+          "candidate": 0.1351
+        },
+        {
+          "round": 3,
+          "order": "candidate→reference",
+          "candidate": 0.144362,
+          "reference": 0.257923
+        },
+        {
+          "round": 4,
+          "order": "reference→candidate",
+          "reference": 0.403066,
+          "candidate": 0.138147
+        },
+        {
+          "round": 5,
+          "order": "candidate→reference",
+          "candidate": 1.073051,
+          "reference": 0.285813
+        },
+        {
+          "round": 6,
+          "order": "reference→candidate",
+          "reference": 0.32549,
+          "candidate": 0.140636
+        },
+        {
+          "round": 7,
+          "order": "candidate→reference",
+          "candidate": 0.154957,
+          "reference": 1.330511
+        },
+        {
+          "round": 8,
+          "order": "reference→candidate",
+          "reference": 0.467579,
+          "candidate": 0.250183
+        },
+        {
+          "round": 9,
+          "order": "candidate→reference",
+          "candidate": 0.150557,
+          "reference": 0.343664
+        },
+        {
+          "round": 10,
+          "order": "reference→candidate",
+          "reference": 0.282104,
+          "candidate": 0.131457
+        },
+        {
+          "round": 11,
+          "order": "candidate→reference",
+          "candidate": 0.147187,
+          "reference": 0.302701
+        },
+        {
+          "round": 12,
+          "order": "reference→candidate",
+          "reference": 0.28806,
+          "candidate": 0.170053
+        },
+        {
+          "round": 13,
+          "order": "candidate→reference",
+          "candidate": 0.176674,
+          "reference": 0.319472
+        },
+        {
+          "round": 14,
+          "order": "reference→candidate",
+          "reference": 0.2952,
+          "candidate": 0.145259
+        },
+        {
+          "round": 15,
+          "order": "candidate→reference",
+          "candidate": 0.184289,
+          "reference": 0.545005
+        },
+        {
+          "round": 16,
+          "order": "reference→candidate",
+          "reference": 2.440355,
+          "candidate": 0.427917
+        },
+        {
+          "round": 17,
+          "order": "candidate→reference",
+          "candidate": 0.151541,
+          "reference": 0.316767
+        },
+        {
+          "round": 18,
+          "order": "reference→candidate",
+          "reference": 0.362273,
+          "candidate": 0.144307
+        },
+        {
+          "round": 19,
+          "order": "candidate→reference",
+          "candidate": 0.148116,
+          "reference": 0.314908
+        },
+        {
+          "round": 20,
+          "order": "reference→candidate",
+          "reference": 0.306048,
+          "candidate": 0.142111
+        },
+        {
+          "round": 21,
+          "order": "candidate→reference",
+          "candidate": 0.137898,
+          "reference": 0.291555
+        },
+        {
+          "round": 22,
+          "order": "reference→candidate",
+          "reference": 0.283916,
+          "candidate": 0.133736
+        },
+        {
+          "round": 23,
+          "order": "candidate→reference",
+          "candidate": 0.138438,
+          "reference": 0.281734
+        },
+        {
+          "round": 24,
+          "order": "reference→candidate",
+          "reference": 0.298434,
+          "candidate": 0.278416
+        },
+        {
+          "round": 25,
+          "order": "candidate→reference",
+          "candidate": 0.144221,
+          "reference": 0.381245
+        },
+        {
+          "round": 26,
+          "order": "reference→candidate",
+          "reference": 0.35505,
+          "candidate": 0.133451
+        },
+        {
+          "round": 27,
+          "order": "candidate→reference",
+          "candidate": 0.132754,
+          "reference": 0.28403
+        },
+        {
+          "round": 28,
+          "order": "reference→candidate",
+          "reference": 0.264938,
+          "candidate": 0.131104
+        },
+        {
+          "round": 29,
+          "order": "candidate→reference",
+          "candidate": 0.132237,
+          "reference": 2.24181
+        },
+        {
+          "round": 30,
+          "order": "reference→candidate",
+          "reference": 0.312802,
+          "candidate": 0.13492
+        },
+        {
+          "round": 31,
+          "order": "candidate→reference",
+          "candidate": 0.183555,
+          "reference": 0.505028
+        },
+        {
+          "round": 32,
+          "order": "reference→candidate",
+          "reference": 0.2934,
+          "candidate": 0.133476
+        },
+        {
+          "round": 33,
+          "order": "candidate→reference",
+          "candidate": 0.136935,
+          "reference": 0.293835
+        },
+        {
+          "round": 34,
+          "order": "reference→candidate",
+          "reference": 0.267998,
+          "candidate": 0.13244
+        },
+        {
+          "round": 35,
+          "order": "candidate→reference",
+          "candidate": 0.146857,
+          "reference": 0.264418
+        },
+        {
+          "round": 36,
+          "order": "reference→candidate",
+          "reference": 0.268414,
+          "candidate": 0.133395
+        },
+        {
+          "round": 37,
+          "order": "candidate→reference",
+          "candidate": 0.16946,
+          "reference": 0.258786
+        },
+        {
+          "round": 38,
+          "order": "reference→candidate",
+          "reference": 1.279696,
+          "candidate": 0.474605
+        },
+        {
+          "round": 39,
+          "order": "candidate→reference",
+          "candidate": 0.143176,
+          "reference": 0.297151
+        }
+      ]
+    },
+    {
+      "size": 250,
+      "query": "prefix-en",
+      "text": "set",
+      "visible_targets": 237,
+      "result_count": {
+        "reference": 63,
+        "candidate": 63
+      },
+      "reference": {
+        "p50_ms": 0.279548,
+        "p95_ms": 2.060799,
+        "min_ms": 0.245209,
+        "max_ms": 3.193623
+      },
+      "candidate": {
+        "p50_ms": 0.153416,
+        "p95_ms": 0.196258,
+        "min_ms": 0.139916,
+        "max_ms": 1.292554
+      },
+      "paired_delta": {
+        "p50_ms": -0.137668,
+        "p95_ms": -0.072132,
+        "min_ms": -3.003314,
+        "max_ms": 1.039714
+      },
+      "raw": [
+        {
+          "round": 0,
+          "order": "candidate→reference",
+          "candidate": 0.18492,
+          "reference": 0.245209
+        },
+        {
+          "round": 1,
+          "order": "reference→candidate",
+          "reference": 0.276751,
+          "candidate": 0.14807
+        },
+        {
+          "round": 2,
+          "order": "candidate→reference",
+          "candidate": 0.175206,
+          "reference": 0.247338
+        },
+        {
+          "round": 3,
+          "order": "reference→candidate",
+          "reference": 2.089693,
+          "candidate": 0.177673
+        },
+        {
+          "round": 4,
+          "order": "candidate→reference",
+          "candidate": 0.171807,
+          "reference": 0.354617
+        },
+        {
+          "round": 5,
+          "order": "reference→candidate",
+          "reference": 0.269908,
+          "candidate": 0.180141
+        },
+        {
+          "round": 6,
+          "order": "candidate→reference",
+          "candidate": 0.16065,
+          "reference": 0.250113
+        },
+        {
+          "round": 7,
+          "order": "reference→candidate",
+          "reference": 1.558919,
+          "candidate": 0.200089
+        },
+        {
+          "round": 8,
+          "order": "candidate→reference",
+          "candidate": 0.169676,
+          "reference": 0.261924
+        },
+        {
+          "round": 9,
+          "order": "reference→candidate",
+          "reference": 3.193623,
+          "candidate": 0.190309
+        },
+        {
+          "round": 10,
+          "order": "candidate→reference",
+          "candidate": 1.292554,
+          "reference": 0.25284
+        },
+        {
+          "round": 11,
+          "order": "reference→candidate",
+          "reference": 0.264468,
+          "candidate": 0.141026
+        },
+        {
+          "round": 12,
+          "order": "candidate→reference",
+          "candidate": 0.196258,
+          "reference": 2.060799
+        },
+        {
+          "round": 13,
+          "order": "reference→candidate",
+          "reference": 0.408481,
+          "candidate": 0.153416
+        },
+        {
+          "round": 14,
+          "order": "candidate→reference",
+          "candidate": 0.158331,
+          "reference": 0.279548
+        },
+        {
+          "round": 15,
+          "order": "reference→candidate",
+          "reference": 0.671511,
+          "candidate": 0.152868
+        },
+        {
+          "round": 16,
+          "order": "candidate→reference",
+          "candidate": 0.149917,
+          "reference": 0.862013
+        },
+        {
+          "round": 17,
+          "order": "reference→candidate",
+          "reference": 0.316648,
+          "candidate": 0.152121
+        },
+        {
+          "round": 18,
+          "order": "candidate→reference",
+          "candidate": 0.15889,
+          "reference": 0.263117
+        },
+        {
+          "round": 19,
+          "order": "reference→candidate",
+          "reference": 0.422342,
+          "candidate": 0.18739
+        },
+        {
+          "round": 20,
+          "order": "candidate→reference",
+          "candidate": 0.163934,
+          "reference": 0.25907
+        },
+        {
+          "round": 21,
+          "order": "reference→candidate",
+          "reference": 0.252225,
+          "candidate": 0.140428
+        },
+        {
+          "round": 22,
+          "order": "candidate→reference",
+          "candidate": 0.150711,
+          "reference": 0.462361
+        },
+        {
+          "round": 23,
+          "order": "reference→candidate",
+          "reference": 0.297123,
+          "candidate": 0.159455
+        },
+        {
+          "round": 24,
+          "order": "candidate→reference",
+          "candidate": 0.152376,
+          "reference": 1.488762
+        },
+        {
+          "round": 25,
+          "order": "reference→candidate",
+          "reference": 0.339224,
+          "candidate": 0.144354
+        },
+        {
+          "round": 26,
+          "order": "candidate→reference",
+          "candidate": 0.146149,
+          "reference": 0.318951
+        },
+        {
+          "round": 27,
+          "order": "reference→candidate",
+          "reference": 0.24893,
+          "candidate": 0.155687
+        },
+        {
+          "round": 28,
+          "order": "candidate→reference",
+          "candidate": 0.146774,
+          "reference": 0.247757
+        },
+        {
+          "round": 29,
+          "order": "reference→candidate",
+          "reference": 0.307364,
+          "candidate": 0.143721
+        },
+        {
+          "round": 30,
+          "order": "candidate→reference",
+          "candidate": 0.188072,
+          "reference": 0.264631
+        },
+        {
+          "round": 31,
+          "order": "reference→candidate",
+          "reference": 0.270978,
+          "candidate": 0.142555
+        },
+        {
+          "round": 32,
+          "order": "candidate→reference",
+          "candidate": 0.162916,
+          "reference": 0.250691
+        },
+        {
+          "round": 33,
+          "order": "reference→candidate",
+          "reference": 0.349091,
+          "candidate": 0.145555
+        },
+        {
+          "round": 34,
+          "order": "candidate→reference",
+          "candidate": 0.151366,
+          "reference": 0.245948
+        },
+        {
+          "round": 35,
+          "order": "reference→candidate",
+          "reference": 0.297259,
+          "candidate": 0.140298
+        },
+        {
+          "round": 36,
+          "order": "candidate→reference",
+          "candidate": 0.149536,
+          "reference": 0.246545
+        },
+        {
+          "round": 37,
+          "order": "reference→candidate",
+          "reference": 0.251568,
+          "candidate": 0.139916
+        },
+        {
+          "round": 38,
+          "order": "candidate→reference",
+          "candidate": 0.158797,
+          "reference": 0.336847
+        },
+        {
+          "round": 39,
+          "order": "reference→candidate",
+          "reference": 0.296932,
+          "candidate": 0.151975
+        }
+      ]
+    },
+    {
+      "size": 250,
+      "query": "fuzzy-en",
+      "text": "sng",
+      "visible_targets": 237,
+      "result_count": {
+        "reference": 62,
+        "candidate": 62
+      },
+      "reference": {
+        "p50_ms": 0.322009,
+        "p95_ms": 1.768627,
+        "min_ms": 0.260319,
+        "max_ms": 3.070759
+      },
+      "candidate": {
+        "p50_ms": 0.171977,
+        "p95_ms": 0.854565,
+        "min_ms": 0.150114,
+        "max_ms": 3.281149
+      },
+      "paired_delta": {
+        "p50_ms": -0.15026199999999998,
+        "p95_ms": 0.280967,
+        "min_ms": -2.5118919999999996,
+        "max_ms": 2.95914
+      },
+      "raw": [
+        {
+          "round": 0,
+          "order": "reference→candidate",
+          "reference": 2.564464,
+          "candidate": 0.854565
+        },
+        {
+          "round": 1,
+          "order": "candidate→reference",
+          "candidate": 0.161347,
+          "reference": 0.262993
+        },
+        {
+          "round": 2,
+          "order": "reference→candidate",
+          "reference": 0.322009,
+          "candidate": 3.281149
+        },
+        {
+          "round": 3,
+          "order": "candidate→reference",
+          "candidate": 0.157622,
+          "reference": 0.260319
+        },
+        {
+          "round": 4,
+          "order": "reference→candidate",
+          "reference": 0.797284,
+          "candidate": 0.241819
+        },
+        {
+          "round": 5,
+          "order": "candidate→reference",
+          "candidate": 0.175062,
+          "reference": 0.46706
+        },
+        {
+          "round": 6,
+          "order": "reference→candidate",
+          "reference": 1.768627,
+          "candidate": 0.198259
+        },
+        {
+          "round": 7,
+          "order": "candidate→reference",
+          "candidate": 0.165874,
+          "reference": 0.283777
+        },
+        {
+          "round": 8,
+          "order": "reference→candidate",
+          "reference": 0.276279,
+          "candidate": 0.150114
+        },
+        {
+          "round": 9,
+          "order": "candidate→reference",
+          "candidate": 0.558867,
+          "reference": 3.070759
+        },
+        {
+          "round": 10,
+          "order": "reference→candidate",
+          "reference": 0.311157,
+          "candidate": 0.18535
+        },
+        {
+          "round": 11,
+          "order": "candidate→reference",
+          "candidate": 1.38594,
+          "reference": 0.312091
+        },
+        {
+          "round": 12,
+          "order": "reference→candidate",
+          "reference": 0.288426,
+          "candidate": 0.160615
+        },
+        {
+          "round": 13,
+          "order": "candidate→reference",
+          "candidate": 0.203351,
+          "reference": 0.894759
+        },
+        {
+          "round": 14,
+          "order": "reference→candidate",
+          "reference": 0.919933,
+          "candidate": 0.266239
+        },
+        {
+          "round": 15,
+          "order": "candidate→reference",
+          "candidate": 0.174041,
+          "reference": 1.369683
+        },
+        {
+          "round": 16,
+          "order": "reference→candidate",
+          "reference": 0.501281,
+          "candidate": 0.163172
+        },
+        {
+          "round": 17,
+          "order": "candidate→reference",
+          "candidate": 0.184211,
+          "reference": 1.615779
+        },
+        {
+          "round": 18,
+          "order": "reference→candidate",
+          "reference": 0.33001,
+          "candidate": 0.163697
+        },
+        {
+          "round": 19,
+          "order": "candidate→reference",
+          "candidate": 0.181862,
+          "reference": 0.347907
+        },
+        {
+          "round": 20,
+          "order": "reference→candidate",
+          "reference": 0.322019,
+          "candidate": 0.270086
+        },
+        {
+          "round": 21,
+          "order": "candidate→reference",
+          "candidate": 0.197674,
+          "reference": 0.383997
+        },
+        {
+          "round": 22,
+          "order": "reference→candidate",
+          "reference": 0.349947,
+          "candidate": 0.160561
+        },
+        {
+          "round": 23,
+          "order": "candidate→reference",
+          "candidate": 0.166064,
+          "reference": 0.304982
+        },
+        {
+          "round": 24,
+          "order": "reference→candidate",
+          "reference": 0.310155,
+          "candidate": 0.160599
+        },
+        {
+          "round": 25,
+          "order": "candidate→reference",
+          "candidate": 0.213194,
+          "reference": 0.272319
+        },
+        {
+          "round": 26,
+          "order": "reference→candidate",
+          "reference": 0.328282,
+          "candidate": 0.182715
+        },
+        {
+          "round": 27,
+          "order": "candidate→reference",
+          "candidate": 0.153534,
+          "reference": 0.301141
+        },
+        {
+          "round": 28,
+          "order": "reference→candidate",
+          "reference": 0.308069,
+          "candidate": 0.157807
+        },
+        {
+          "round": 29,
+          "order": "candidate→reference",
+          "candidate": 0.562976,
+          "reference": 0.282009
+        },
+        {
+          "round": 30,
+          "order": "reference→candidate",
+          "reference": 0.276548,
+          "candidate": 0.182543
+        },
+        {
+          "round": 31,
+          "order": "candidate→reference",
+          "candidate": 0.165759,
+          "reference": 1.264948
+        },
+        {
+          "round": 32,
+          "order": "reference→candidate",
+          "reference": 0.28084,
+          "candidate": 0.171977
+        },
+        {
+          "round": 33,
+          "order": "candidate→reference",
+          "candidate": 0.1603,
+          "reference": 1.694612
+        },
+        {
+          "round": 34,
+          "order": "reference→candidate",
+          "reference": 0.280733,
+          "candidate": 0.155008
+        },
+        {
+          "round": 35,
+          "order": "candidate→reference",
+          "candidate": 0.168298,
+          "reference": 0.597031
+        },
+        {
+          "round": 36,
+          "order": "reference→candidate",
+          "reference": 0.315651,
+          "candidate": 0.156655
+        },
+        {
+          "round": 37,
+          "order": "candidate→reference",
+          "candidate": 0.187252,
+          "reference": 0.271156
+        },
+        {
+          "round": 38,
+          "order": "reference→candidate",
+          "reference": 0.324744,
+          "candidate": 0.158884
+        },
+        {
+          "round": 39,
+          "order": "candidate→reference",
+          "candidate": 0.166804,
+          "reference": 0.279929
+        }
+      ]
+    },
+    {
+      "size": 250,
+      "query": "canonical-accent",
+      "text": "  CAFÉ  ",
+      "visible_targets": 237,
+      "result_count": {
+        "reference": 26,
+        "candidate": 26
+      },
+      "reference": {
+        "p50_ms": 0.281884,
+        "p95_ms": 1.494826,
+        "min_ms": 0.255439,
+        "max_ms": 3.356854
+      },
+      "candidate": {
+        "p50_ms": 0.147871,
+        "p95_ms": 0.227262,
+        "min_ms": 0.139085,
+        "max_ms": 0.815764
+      },
+      "paired_delta": {
+        "p50_ms": -0.133494,
+        "p95_ms": -0.05025400000000002,
+        "min_ms": -3.143166,
+        "max_ms": 0.534524
+      },
+      "raw": [
+        {
+          "round": 0,
+          "order": "candidate→reference",
+          "candidate": 0.146745,
+          "reference": 0.257881
+        },
+        {
+          "round": 1,
+          "order": "reference→candidate",
+          "reference": 0.257128,
+          "candidate": 0.153807
+        },
+        {
+          "round": 2,
+          "order": "candidate→reference",
+          "candidate": 0.166847,
+          "reference": 0.385665
+        },
+        {
+          "round": 3,
+          "order": "reference→candidate",
+          "reference": 0.504879,
+          "candidate": 0.142289
+        },
+        {
+          "round": 4,
+          "order": "candidate→reference",
+          "candidate": 0.141094,
+          "reference": 0.284238
+        },
+        {
+          "round": 5,
+          "order": "reference→candidate",
+          "reference": 0.260153,
+          "candidate": 0.209899
+        },
+        {
+          "round": 6,
+          "order": "candidate→reference",
+          "candidate": 0.213688,
+          "reference": 3.356854
+        },
+        {
+          "round": 7,
+          "order": "reference→candidate",
+          "reference": 0.28124,
+          "candidate": 0.815764
+        },
+        {
+          "round": 8,
+          "order": "candidate→reference",
+          "candidate": 0.147871,
+          "reference": 0.96656
+        },
+        {
+          "round": 9,
+          "order": "reference→candidate",
+          "reference": 0.32266,
+          "candidate": 0.146549
+        },
+        {
+          "round": 10,
+          "order": "candidate→reference",
+          "candidate": 0.171263,
+          "reference": 1.494826
+        },
+        {
+          "round": 11,
+          "order": "reference→candidate",
+          "reference": 0.315873,
+          "candidate": 0.140464
+        },
+        {
+          "round": 12,
+          "order": "candidate→reference",
+          "candidate": 0.185148,
+          "reference": 0.263007
+        },
+        {
+          "round": 13,
+          "order": "reference→candidate",
+          "reference": 0.268075,
+          "candidate": 0.171042
+        },
+        {
+          "round": 14,
+          "order": "candidate→reference",
+          "candidate": 0.143937,
+          "reference": 0.985765
+        },
+        {
+          "round": 15,
+          "order": "reference→candidate",
+          "reference": 2.379747,
+          "candidate": 0.167808
+        },
+        {
+          "round": 16,
+          "order": "candidate→reference",
+          "candidate": 0.163489,
+          "reference": 0.365964
+        },
+        {
+          "round": 17,
+          "order": "reference→candidate",
+          "reference": 0.384879,
+          "candidate": 0.149299
+        },
+        {
+          "round": 18,
+          "order": "candidate→reference",
+          "candidate": 0.156331,
+          "reference": 0.308611
+        },
+        {
+          "round": 19,
+          "order": "reference→candidate",
+          "reference": 0.276241,
+          "candidate": 0.142747
+        },
+        {
+          "round": 20,
+          "order": "candidate→reference",
+          "candidate": 0.146501,
+          "reference": 0.265992
+        },
+        {
+          "round": 21,
+          "order": "reference→candidate",
+          "reference": 0.272137,
+          "candidate": 0.177619
+        },
+        {
+          "round": 22,
+          "order": "candidate→reference",
+          "candidate": 0.141047,
+          "reference": 0.357985
+        },
+        {
+          "round": 23,
+          "order": "reference→candidate",
+          "reference": 0.281232,
+          "candidate": 0.227262
+        },
+        {
+          "round": 24,
+          "order": "candidate→reference",
+          "candidate": 0.139416,
+          "reference": 0.26102
+        },
+        {
+          "round": 25,
+          "order": "reference→candidate",
+          "reference": 0.281884,
+          "candidate": 0.445283
+        },
+        {
+          "round": 26,
+          "order": "candidate→reference",
+          "candidate": 0.161526,
+          "reference": 0.2749
+        },
+        {
+          "round": 27,
+          "order": "reference→candidate",
+          "reference": 0.263177,
+          "candidate": 0.141119
+        },
+        {
+          "round": 28,
+          "order": "candidate→reference",
+          "candidate": 0.180837,
+          "reference": 0.263177
+        },
+        {
+          "round": 29,
+          "order": "reference→candidate",
+          "reference": 0.266917,
+          "candidate": 0.141555
+        },
+        {
+          "round": 30,
+          "order": "candidate→reference",
+          "candidate": 0.139085,
+          "reference": 0.255439
+        },
+        {
+          "round": 31,
+          "order": "reference→candidate",
+          "reference": 0.298027,
+          "candidate": 0.140883
+        },
+        {
+          "round": 32,
+          "order": "candidate→reference",
+          "candidate": 0.142034,
+          "reference": 0.285724
+        },
+        {
+          "round": 33,
+          "order": "reference→candidate",
+          "reference": 0.289342,
+          "candidate": 0.14696
+        },
+        {
+          "round": 34,
+          "order": "candidate→reference",
+          "candidate": 0.224606,
+          "reference": 0.292851
+        },
+        {
+          "round": 35,
+          "order": "reference→candidate",
+          "reference": 0.312088,
+          "candidate": 0.139459
+        },
+        {
+          "round": 36,
+          "order": "candidate→reference",
+          "candidate": 0.142784,
+          "reference": 0.261388
+        },
+        {
+          "round": 37,
+          "order": "reference→candidate",
+          "reference": 0.265861,
+          "candidate": 0.143476
+        },
+        {
+          "round": 38,
+          "order": "candidate→reference",
+          "candidate": 0.166042,
+          "reference": 0.27176
+        },
+        {
+          "round": 39,
+          "order": "reference→candidate",
+          "reference": 0.305323,
+          "candidate": 0.149222
+        }
+      ]
+    },
+    {
+      "size": 250,
+      "query": "malayalam-vowel",
+      "text": "കിളി",
+      "visible_targets": 237,
+      "result_count": {
+        "reference": 28,
+        "candidate": 28
+      },
+      "reference": {
+        "p50_ms": 0.36605,
+        "p95_ms": 2.015322,
+        "min_ms": 0.314407,
+        "max_ms": 6.687957
+      },
+      "candidate": {
+        "p50_ms": 0.156065,
+        "p95_ms": 0.888884,
+        "min_ms": 0.134402,
+        "max_ms": 1.529039
+      },
+      "paired_delta": {
+        "p50_ms": -0.21007099999999998,
+        "p95_ms": 0.555356,
+        "min_ms": -6.549597,
+        "max_ms": 1.160996
+      },
+      "raw": [
+        {
+          "round": 0,
+          "order": "reference→candidate",
+          "reference": 0.327748,
+          "candidate": 0.140651
+        },
+        {
+          "round": 1,
+          "order": "candidate→reference",
+          "candidate": 0.164891,
+          "reference": 2.015322
+        },
+        {
+          "round": 2,
+          "order": "reference→candidate",
+          "reference": 6.687957,
+          "candidate": 0.13836
+        },
+        {
+          "round": 3,
+          "order": "candidate→reference",
+          "candidate": 0.156065,
+          "reference": 0.314407
+        },
+        {
+          "round": 4,
+          "order": "reference→candidate",
+          "reference": 0.320124,
+          "candidate": 0.163813
+        },
+        {
+          "round": 5,
+          "order": "candidate→reference",
+          "candidate": 0.141237,
+          "reference": 0.431655
+        },
+        {
+          "round": 6,
+          "order": "reference→candidate",
+          "reference": 0.333528,
+          "candidate": 0.888884
+        },
+        {
+          "round": 7,
+          "order": "candidate→reference",
+          "candidate": 0.260848,
+          "reference": 0.39025
+        },
+        {
+          "round": 8,
+          "order": "reference→candidate",
+          "reference": 0.3947,
+          "candidate": 0.166732
+        },
+        {
+          "round": 9,
+          "order": "candidate→reference",
+          "candidate": 0.166142,
+          "reference": 1.345861
+        },
+        {
+          "round": 10,
+          "order": "reference→candidate",
+          "reference": 0.359918,
+          "candidate": 0.174336
+        },
+        {
+          "round": 11,
+          "order": "candidate→reference",
+          "candidate": 0.164253,
+          "reference": 2.359698
+        },
+        {
+          "round": 12,
+          "order": "reference→candidate",
+          "reference": 0.329589,
+          "candidate": 1.490585
+        },
+        {
+          "round": 13,
+          "order": "candidate→reference",
+          "candidate": 0.145745,
+          "reference": 0.324605
+        },
+        {
+          "round": 14,
+          "order": "reference→candidate",
+          "reference": 0.350308,
+          "candidate": 0.153796
+        },
+        {
+          "round": 15,
+          "order": "candidate→reference",
+          "candidate": 0.145879,
+          "reference": 0.35595
+        },
+        {
+          "round": 16,
+          "order": "reference→candidate",
+          "reference": 0.36605,
+          "candidate": 0.199845
+        },
+        {
+          "round": 17,
+          "order": "candidate→reference",
+          "candidate": 0.208643,
+          "reference": 0.378638
+        },
+        {
+          "round": 18,
+          "order": "reference→candidate",
+          "reference": 1.974465,
+          "candidate": 0.164864
+        },
+        {
+          "round": 19,
+          "order": "candidate→reference",
+          "candidate": 0.153196,
+          "reference": 0.48941
+        },
+        {
+          "round": 20,
+          "order": "reference→candidate",
+          "reference": 0.824042,
+          "candidate": 0.146288
+        },
+        {
+          "round": 21,
+          "order": "candidate→reference",
+          "candidate": 0.73534,
+          "reference": 0.365872
+        },
+        {
+          "round": 22,
+          "order": "reference→candidate",
+          "reference": 0.360198,
+          "candidate": 0.139248
+        },
+        {
+          "round": 23,
+          "order": "candidate→reference",
+          "candidate": 0.138332,
+          "reference": 1.897903
+        },
+        {
+          "round": 24,
+          "order": "reference→candidate",
+          "reference": 0.446149,
+          "candidate": 0.139839
+        },
+        {
+          "round": 25,
+          "order": "candidate→reference",
+          "candidate": 0.1365,
+          "reference": 0.468116
+        },
+        {
+          "round": 26,
+          "order": "reference→candidate",
+          "reference": 0.316538,
+          "candidate": 0.154293
+        },
+        {
+          "round": 27,
+          "order": "candidate→reference",
+          "candidate": 0.14006,
+          "reference": 0.336414
+        },
+        {
+          "round": 28,
+          "order": "reference→candidate",
+          "reference": 0.351273,
+          "candidate": 0.160461
+        },
+        {
+          "round": 29,
+          "order": "candidate→reference",
+          "candidate": 0.138824,
+          "reference": 0.37977
+        },
+        {
+          "round": 30,
+          "order": "reference→candidate",
+          "reference": 0.315356,
+          "candidate": 0.287244
+        },
+        {
+          "round": 31,
+          "order": "candidate→reference",
+          "candidate": 0.141371,
+          "reference": 0.4493
+        },
+        {
+          "round": 32,
+          "order": "reference→candidate",
+          "reference": 0.322559,
+          "candidate": 0.138872
+        },
+        {
+          "round": 33,
+          "order": "candidate→reference",
+          "candidate": 0.173791,
+          "reference": 0.460499
+        },
+        {
+          "round": 34,
+          "order": "reference→candidate",
+          "reference": 0.400303,
+          "candidate": 0.15627
+        },
+        {
+          "round": 35,
+          "order": "candidate→reference",
+          "candidate": 0.148948,
+          "reference": 0.544578
+        },
+        {
+          "round": 36,
+          "order": "reference→candidate",
+          "reference": 0.364859,
+          "candidate": 0.134402
+        },
+        {
+          "round": 37,
+          "order": "candidate→reference",
+          "candidate": 0.284529,
+          "reference": 0.348957
+        },
+        {
+          "round": 38,
+          "order": "reference→candidate",
+          "reference": 0.435106,
+          "candidate": 1.529039
+        },
+        {
+          "round": 39,
+          "order": "candidate→reference",
+          "candidate": 0.167529,
+          "reference": 0.358534
+        }
+      ]
+    },
+    {
+      "size": 250,
+      "query": "no-match",
+      "text": "zzqxv",
+      "visible_targets": 237,
+      "result_count": {
+        "reference": 0,
+        "candidate": 0
+      },
+      "reference": {
+        "p50_ms": 0.300398,
+        "p95_ms": 2.47463,
+        "min_ms": 0.25761,
+        "max_ms": 3.501961
+      },
+      "candidate": {
+        "p50_ms": 0.143426,
+        "p95_ms": 2.122776,
+        "min_ms": 0.131624,
+        "max_ms": 4.797594
+      },
+      "paired_delta": {
+        "p50_ms": -0.147746,
+        "p95_ms": 1.856312,
+        "min_ms": -3.35913,
+        "max_ms": 4.236884
+      },
+      "raw": [
+        {
+          "round": 0,
+          "order": "candidate→reference",
+          "candidate": 0.140669,
+          "reference": 0.398878
+        },
+        {
+          "round": 1,
+          "order": "reference→candidate",
+          "reference": 0.753075,
+          "candidate": 0.136914
+        },
+        {
+          "round": 2,
+          "order": "candidate→reference",
+          "candidate": 0.141696,
+          "reference": 0.257832
+        },
+        {
+          "round": 3,
+          "order": "reference→candidate",
+          "reference": 2.582539,
+          "candidate": 0.138311
+        },
+        {
+          "round": 4,
+          "order": "candidate→reference",
+          "candidate": 0.146345,
+          "reference": 0.360262
+        },
+        {
+          "round": 5,
+          "order": "reference→candidate",
+          "reference": 0.857387,
+          "candidate": 0.154559
+        },
+        {
+          "round": 6,
+          "order": "candidate→reference",
+          "candidate": 0.142332,
+          "reference": 0.278311
+        },
+        {
+          "round": 7,
+          "order": "reference→candidate",
+          "reference": 0.715133,
+          "candidate": 0.168965
+        },
+        {
+          "round": 8,
+          "order": "candidate→reference",
+          "candidate": 0.176437,
+          "reference": 0.300398
+        },
+        {
+          "round": 9,
+          "order": "reference→candidate",
+          "reference": 0.333889,
+          "candidate": 0.14219
+        },
+        {
+          "round": 10,
+          "order": "candidate→reference",
+          "candidate": 0.164959,
+          "reference": 0.258994
+        },
+        {
+          "round": 11,
+          "order": "reference→candidate",
+          "reference": 0.282863,
+          "candidate": 0.135117
+        },
+        {
+          "round": 12,
+          "order": "candidate→reference",
+          "candidate": 0.142831,
+          "reference": 3.501961
+        },
+        {
+          "round": 13,
+          "order": "reference→candidate",
+          "reference": 0.56071,
+          "candidate": 4.797594
+        },
+        {
+          "round": 14,
+          "order": "candidate→reference",
+          "candidate": 0.153108,
+          "reference": 0.306396
+        },
+        {
+          "round": 15,
+          "order": "reference→candidate",
+          "reference": 1.850709,
+          "candidate": 0.150292
+        },
+        {
+          "round": 16,
+          "order": "candidate→reference",
+          "candidate": 0.13898,
+          "reference": 2.47463
+        },
+        {
+          "round": 17,
+          "order": "reference→candidate",
+          "reference": 0.369141,
+          "candidate": 0.148206
+        },
+        {
+          "round": 18,
+          "order": "candidate→reference",
+          "candidate": 3.06,
+          "reference": 0.319356
+        },
+        {
+          "round": 19,
+          "order": "reference→candidate",
+          "reference": 0.277497,
+          "candidate": 0.16918
+        },
+        {
+          "round": 20,
+          "order": "candidate→reference",
+          "candidate": 0.220709,
+          "reference": 0.261371
+        },
+        {
+          "round": 21,
+          "order": "reference→candidate",
+          "reference": 0.339021,
+          "candidate": 0.158926
+        },
+        {
+          "round": 22,
+          "order": "candidate→reference",
+          "candidate": 0.144618,
+          "reference": 0.293877
+        },
+        {
+          "round": 23,
+          "order": "reference→candidate",
+          "reference": 0.25999,
+          "candidate": 0.131624
+        },
+        {
+          "round": 24,
+          "order": "candidate→reference",
+          "candidate": 0.425512,
+          "reference": 0.275507
+        },
+        {
+          "round": 25,
+          "order": "reference→candidate",
+          "reference": 0.260533,
+          "candidate": 0.152287
+        },
+        {
+          "round": 26,
+          "order": "candidate→reference",
+          "candidate": 2.122776,
+          "reference": 0.266464
+        },
+        {
+          "round": 27,
+          "order": "reference→candidate",
+          "reference": 0.259365,
+          "candidate": 0.13267
+        },
+        {
+          "round": 28,
+          "order": "candidate→reference",
+          "candidate": 0.136188,
+          "reference": 2.325571
+        },
+        {
+          "round": 29,
+          "order": "reference→candidate",
+          "reference": 0.264084,
+          "candidate": 0.138774
+        },
+        {
+          "round": 30,
+          "order": "candidate→reference",
+          "candidate": 0.134726,
+          "reference": 0.25761
+        },
+        {
+          "round": 31,
+          "order": "reference→candidate",
+          "reference": 0.327928,
+          "candidate": 0.16987
+        },
+        {
+          "round": 32,
+          "order": "candidate→reference",
+          "candidate": 0.138163,
+          "reference": 0.257688
+        },
+        {
+          "round": 33,
+          "order": "reference→candidate",
+          "reference": 0.259244,
+          "candidate": 0.132352
+        },
+        {
+          "round": 34,
+          "order": "candidate→reference",
+          "candidate": 0.151628,
+          "reference": 0.258189
+        },
+        {
+          "round": 35,
+          "order": "reference→candidate",
+          "reference": 0.8145,
+          "candidate": 0.140896
+        },
+        {
+          "round": 36,
+          "order": "candidate→reference",
+          "candidate": 0.143426,
+          "reference": 0.261942
+        },
+        {
+          "round": 37,
+          "order": "reference→candidate",
+          "reference": 0.554245,
+          "candidate": 0.135649
+        },
+        {
+          "round": 38,
+          "order": "candidate→reference",
+          "candidate": 1.698446,
+          "reference": 0.420699
+        },
+        {
+          "round": 39,
+          "order": "reference→candidate",
+          "reference": 0.29878,
+          "candidate": 0.137835
+        }
+      ]
+    },
+    {
+      "size": 1000,
+      "query": "exact-en",
+      "text": "Settings",
+      "visible_targets": 928,
+      "result_count": {
+        "reference": 116,
+        "candidate": 116
+      },
+      "reference": {
+        "p50_ms": 1.688218,
+        "p95_ms": 4.527242,
+        "min_ms": 1.056153,
+        "max_ms": 6.526404
+      },
+      "candidate": {
+        "p50_ms": 0.566279,
+        "p95_ms": 2.863885,
+        "min_ms": 0.522179,
+        "max_ms": 4.532622
+      },
+      "paired_delta": {
+        "p50_ms": -1.0428220000000001,
+        "p95_ms": 0.17043500000000011,
+        "min_ms": -5.979163000000001,
+        "max_ms": 1.6361369999999997
+      },
+      "raw": [
+        {
+          "round": 0,
+          "order": "reference→candidate",
+          "reference": 1.127217,
+          "candidate": 0.540003
+        },
+        {
+          "round": 1,
+          "order": "candidate→reference",
+          "candidate": 0.528763,
+          "reference": 3.146148
+        },
+        {
+          "round": 2,
+          "order": "reference→candidate",
+          "reference": 4.527242,
+          "candidate": 0.93135
+        },
+        {
+          "round": 3,
+          "order": "candidate→reference",
+          "candidate": 0.553214,
+          "reference": 1.134
+        },
+        {
+          "round": 4,
+          "order": "reference→candidate",
+          "reference": 6.526404,
+          "candidate": 0.547241
+        },
+        {
+          "round": 5,
+          "order": "candidate→reference",
+          "candidate": 2.863885,
+          "reference": 1.227748
+        },
+        {
+          "round": 6,
+          "order": "reference→candidate",
+          "reference": 1.305495,
+          "candidate": 0.527349
+        },
+        {
+          "round": 7,
+          "order": "candidate→reference",
+          "candidate": 0.580506,
+          "reference": 2.908733
+        },
+        {
+          "round": 8,
+          "order": "reference→candidate",
+          "reference": 3.648377,
+          "candidate": 0.566279
+        },
+        {
+          "round": 9,
+          "order": "candidate→reference",
+          "candidate": 0.560857,
+          "reference": 2.229609
+        },
+        {
+          "round": 10,
+          "order": "reference→candidate",
+          "reference": 1.26111,
+          "candidate": 0.594905
+        },
+        {
+          "round": 11,
+          "order": "candidate→reference",
+          "candidate": 0.568329,
+          "reference": 3.669266
+        },
+        {
+          "round": 12,
+          "order": "reference→candidate",
+          "reference": 4.201457,
+          "candidate": 0.958763
+        },
+        {
+          "round": 13,
+          "order": "candidate→reference",
+          "candidate": 0.545538,
+          "reference": 1.219721
+        },
+        {
+          "round": 14,
+          "order": "reference→candidate",
+          "reference": 1.929777,
+          "candidate": 0.630964
+        },
+        {
+          "round": 15,
+          "order": "candidate→reference",
+          "candidate": 0.672154,
+          "reference": 2.792724
+        },
+        {
+          "round": 16,
+          "order": "reference→candidate",
+          "reference": 6.186277,
+          "candidate": 4.532622
+        },
+        {
+          "round": 17,
+          "order": "candidate→reference",
+          "candidate": 1.022437,
+          "reference": 1.374126
+        },
+        {
+          "round": 18,
+          "order": "reference→candidate",
+          "reference": 1.711927,
+          "candidate": 1.492322
+        },
+        {
+          "round": 19,
+          "order": "candidate→reference",
+          "candidate": 1.439662,
+          "reference": 1.311034
+        },
+        {
+          "round": 20,
+          "order": "reference→candidate",
+          "reference": 1.291764,
+          "candidate": 0.531143
+        },
+        {
+          "round": 21,
+          "order": "candidate→reference",
+          "candidate": 1.262974,
+          "reference": 1.092539
+        },
+        {
+          "round": 22,
+          "order": "reference→candidate",
+          "reference": 3.055194,
+          "candidate": 0.556868
+        },
+        {
+          "round": 23,
+          "order": "candidate→reference",
+          "candidate": 0.536828,
+          "reference": 1.096734
+        },
+        {
+          "round": 24,
+          "order": "reference→candidate",
+          "reference": 1.963255,
+          "candidate": 0.754805
+        },
+        {
+          "round": 25,
+          "order": "candidate→reference",
+          "candidate": 0.552141,
+          "reference": 1.371673
+        },
+        {
+          "round": 26,
+          "order": "reference→candidate",
+          "reference": 1.257774,
+          "candidate": 0.522179
+        },
+        {
+          "round": 27,
+          "order": "candidate→reference",
+          "candidate": 0.52792,
+          "reference": 1.06973
+        },
+        {
+          "round": 28,
+          "order": "reference→candidate",
+          "reference": 1.688218,
+          "candidate": 0.645396
+        },
+        {
+          "round": 29,
+          "order": "candidate→reference",
+          "candidate": 0.52391,
+          "reference": 3.694948
+        },
+        {
+          "round": 30,
+          "order": "reference→candidate",
+          "reference": 1.056153,
+          "candidate": 1.537976
+        },
+        {
+          "round": 31,
+          "order": "candidate→reference",
+          "candidate": 0.754742,
+          "reference": 1.305425
+        },
+        {
+          "round": 32,
+          "order": "reference→candidate",
+          "reference": 1.257232,
+          "candidate": 0.562488
+        },
+        {
+          "round": 33,
+          "order": "candidate→reference",
+          "candidate": 0.972951,
+          "reference": 2.632943
+        },
+        {
+          "round": 34,
+          "order": "reference→candidate",
+          "reference": 1.793493,
+          "candidate": 0.56107
+        },
+        {
+          "round": 35,
+          "order": "candidate→reference",
+          "candidate": 0.558334,
+          "reference": 1.443146
+        },
+        {
+          "round": 36,
+          "order": "reference→candidate",
+          "reference": 1.660982,
+          "candidate": 0.569139
+        },
+        {
+          "round": 37,
+          "order": "candidate→reference",
+          "candidate": 0.54514,
+          "reference": 2.269296
+        },
+        {
+          "round": 38,
+          "order": "reference→candidate",
+          "reference": 4.192063,
+          "candidate": 0.556178
+        },
+        {
+          "round": 39,
+          "order": "candidate→reference",
+          "candidate": 2.912683,
+          "reference": 2.793327
+        }
+      ]
+    },
+    {
+      "size": 1000,
+      "query": "prefix-en",
+      "text": "set",
+      "visible_targets": 928,
+      "result_count": {
+        "reference": 236,
+        "candidate": 236
+      },
+      "reference": {
+        "p50_ms": 1.884869,
+        "p95_ms": 3.64367,
+        "min_ms": 1.007739,
+        "max_ms": 5.471333
+      },
+      "candidate": {
+        "p50_ms": 0.68241,
+        "p95_ms": 2.780139,
+        "min_ms": 0.569293,
+        "max_ms": 4.593177
+      },
+      "paired_delta": {
+        "p50_ms": -0.6120450000000001,
+        "p95_ms": 1.059398,
+        "min_ms": -4.900659999999999,
+        "max_ms": 3.539154
+      },
+      "raw": [
+        {
+          "round": 0,
+          "order": "candidate→reference",
+          "candidate": 2.780139,
+          "reference": 3.029751
+        },
+        {
+          "round": 1,
+          "order": "reference→candidate",
+          "reference": 2.306604,
+          "candidate": 1.869968
+        },
+        {
+          "round": 2,
+          "order": "candidate→reference",
+          "candidate": 0.703758,
+          "reference": 2.617552
+        },
+        {
+          "round": 3,
+          "order": "reference→candidate",
+          "reference": 3.212539,
+          "candidate": 0.627154
+        },
+        {
+          "round": 4,
+          "order": "candidate→reference",
+          "candidate": 0.709783,
+          "reference": 1.181913
+        },
+        {
+          "round": 5,
+          "order": "reference→candidate",
+          "reference": 4.513697,
+          "candidate": 0.779192
+        },
+        {
+          "round": 6,
+          "order": "candidate→reference",
+          "candidate": 0.828658,
+          "reference": 1.066027
+        },
+        {
+          "round": 7,
+          "order": "reference→candidate",
+          "reference": 3.64367,
+          "candidate": 0.766706
+        },
+        {
+          "round": 8,
+          "order": "candidate→reference",
+          "candidate": 0.709526,
+          "reference": 2.588607
+        },
+        {
+          "round": 9,
+          "order": "reference→candidate",
+          "reference": 1.054023,
+          "candidate": 4.593177
+        },
+        {
+          "round": 10,
+          "order": "candidate→reference",
+          "candidate": 1.70598,
+          "reference": 2.012775
+        },
+        {
+          "round": 11,
+          "order": "reference→candidate",
+          "reference": 2.873084,
+          "candidate": 0.645968
+        },
+        {
+          "round": 12,
+          "order": "candidate→reference",
+          "candidate": 0.69354,
+          "reference": 1.109347
+        },
+        {
+          "round": 13,
+          "order": "reference→candidate",
+          "reference": 1.100265,
+          "candidate": 0.583473
+        },
+        {
+          "round": 14,
+          "order": "candidate→reference",
+          "candidate": 0.900478,
+          "reference": 1.884869
+        },
+        {
+          "round": 15,
+          "order": "reference→candidate",
+          "reference": 1.404564,
+          "candidate": 0.606099
+        },
+        {
+          "round": 16,
+          "order": "candidate→reference",
+          "candidate": 1.441312,
+          "reference": 2.583035
+        },
+        {
+          "round": 17,
+          "order": "reference→candidate",
+          "reference": 1.375879,
+          "candidate": 0.689365
+        },
+        {
+          "round": 18,
+          "order": "candidate→reference",
+          "candidate": 2.016447,
+          "reference": 2.0728
+        },
+        {
+          "round": 19,
+          "order": "reference→candidate",
+          "reference": 1.082629,
+          "candidate": 2.142027
+        },
+        {
+          "round": 20,
+          "order": "candidate→reference",
+          "candidate": 0.68241,
+          "reference": 1.988323
+        },
+        {
+          "round": 21,
+          "order": "reference→candidate",
+          "reference": 1.210279,
+          "candidate": 0.598234
+        },
+        {
+          "round": 22,
+          "order": "candidate→reference",
+          "candidate": 0.601873,
+          "reference": 2.015979
+        },
+        {
+          "round": 23,
+          "order": "reference→candidate",
+          "reference": 1.17853,
+          "candidate": 0.679156
+        },
+        {
+          "round": 24,
+          "order": "candidate→reference",
+          "candidate": 0.633111,
+          "reference": 1.007739
+        },
+        {
+          "round": 25,
+          "order": "reference→candidate",
+          "reference": 2.633156,
+          "candidate": 0.569293
+        },
+        {
+          "round": 26,
+          "order": "candidate→reference",
+          "candidate": 0.590601,
+          "reference": 1.02156
+        },
+        {
+          "round": 27,
+          "order": "reference→candidate",
+          "reference": 1.118547,
+          "candidate": 0.587281
+        },
+        {
+          "round": 28,
+          "order": "candidate→reference",
+          "candidate": 0.612353,
+          "reference": 1.033424
+        },
+        {
+          "round": 29,
+          "order": "reference→candidate",
+          "reference": 3.453718,
+          "candidate": 0.607437
+        },
+        {
+          "round": 30,
+          "order": "candidate→reference",
+          "candidate": 1.017409,
+          "reference": 2.470863
+        },
+        {
+          "round": 31,
+          "order": "reference→candidate",
+          "reference": 1.023743,
+          "candidate": 0.906013
+        },
+        {
+          "round": 32,
+          "order": "candidate→reference",
+          "candidate": 0.630818,
+          "reference": 3.350055
+        },
+        {
+          "round": 33,
+          "order": "reference→candidate",
+          "reference": 1.481638,
+          "candidate": 3.426583
+        },
+        {
+          "round": 34,
+          "order": "candidate→reference",
+          "candidate": 0.639612,
+          "reference": 1.040849
+        },
+        {
+          "round": 35,
+          "order": "reference→candidate",
+          "reference": 3.158497,
+          "candidate": 0.624451
+        },
+        {
+          "round": 36,
+          "order": "candidate→reference",
+          "candidate": 0.664621,
+          "reference": 3.613489
+        },
+        {
+          "round": 37,
+          "order": "reference→candidate",
+          "reference": 1.079546,
+          "candidate": 0.596233
+        },
+        {
+          "round": 38,
+          "order": "candidate→reference",
+          "candidate": 0.719181,
+          "reference": 1.202967
+        },
+        {
+          "round": 39,
+          "order": "reference→candidate",
+          "reference": 5.471333,
+          "candidate": 0.570673
+        }
+      ]
+    },
+    {
+      "size": 1000,
+      "query": "fuzzy-en",
+      "text": "sng",
+      "visible_targets": 928,
+      "result_count": {
+        "reference": 235,
+        "candidate": 235
+      },
+      "reference": {
+        "p50_ms": 1.714842,
+        "p95_ms": 5.337765,
+        "min_ms": 1.114596,
+        "max_ms": 8.065512
+      },
+      "candidate": {
+        "p50_ms": 0.73779,
+        "p95_ms": 2.273688,
+        "min_ms": 0.618167,
+        "max_ms": 4.335427
+      },
+      "paired_delta": {
+        "p50_ms": -0.960014,
+        "p95_ms": 1.1422809999999999,
+        "min_ms": -6.513377,
+        "max_ms": 3.0275920000000003
+      },
+      "raw": [
+        {
+          "round": 0,
+          "order": "reference→candidate",
+          "reference": 2.667004,
+          "candidate": 0.664986
+        },
+        {
+          "round": 1,
+          "order": "candidate→reference",
+          "candidate": 1.759543,
+          "reference": 3.176771
+        },
+        {
+          "round": 2,
+          "order": "reference→candidate",
+          "reference": 1.237861,
+          "candidate": 0.807923
+        },
+        {
+          "round": 3,
+          "order": "candidate→reference",
+          "candidate": 2.051289,
+          "reference": 4.66179
+        },
+        {
+          "round": 4,
+          "order": "reference→candidate",
+          "reference": 2.915481,
+          "candidate": 0.692106
+        },
+        {
+          "round": 5,
+          "order": "candidate→reference",
+          "candidate": 1.949035,
+          "reference": 1.951063
+        },
+        {
+          "round": 6,
+          "order": "reference→candidate",
+          "reference": 2.90019,
+          "candidate": 0.818756
+        },
+        {
+          "round": 7,
+          "order": "candidate→reference",
+          "candidate": 1.318678,
+          "reference": 4.815185
+        },
+        {
+          "round": 8,
+          "order": "reference→candidate",
+          "reference": 1.714842,
+          "candidate": 0.686469
+        },
+        {
+          "round": 9,
+          "order": "candidate→reference",
+          "candidate": 0.726322,
+          "reference": 3.082429
+        },
+        {
+          "round": 10,
+          "order": "reference→candidate",
+          "reference": 1.428124,
+          "candidate": 1.665994
+        },
+        {
+          "round": 11,
+          "order": "candidate→reference",
+          "candidate": 0.688365,
+          "reference": 2.474506
+        },
+        {
+          "round": 12,
+          "order": "reference→candidate",
+          "reference": 1.20303,
+          "candidate": 2.937884
+        },
+        {
+          "round": 13,
+          "order": "candidate→reference",
+          "candidate": 0.629314,
+          "reference": 5.337765
+        },
+        {
+          "round": 14,
+          "order": "reference→candidate",
+          "reference": 4.779798,
+          "candidate": 0.846432
+        },
+        {
+          "round": 15,
+          "order": "candidate→reference",
+          "candidate": 0.73218,
+          "reference": 1.493312
+        },
+        {
+          "round": 16,
+          "order": "reference→candidate",
+          "reference": 8.065512,
+          "candidate": 1.552135
+        },
+        {
+          "round": 17,
+          "order": "candidate→reference",
+          "candidate": 0.685812,
+          "reference": 5.514287
+        },
+        {
+          "round": 18,
+          "order": "reference→candidate",
+          "reference": 1.213407,
+          "candidate": 0.933732
+        },
+        {
+          "round": 19,
+          "order": "candidate→reference",
+          "candidate": 0.686085,
+          "reference": 2.393674
+        },
+        {
+          "round": 20,
+          "order": "reference→candidate",
+          "reference": 1.178076,
+          "candidate": 0.677516
+        },
+        {
+          "round": 21,
+          "order": "candidate→reference",
+          "candidate": 0.859284,
+          "reference": 1.201593
+        },
+        {
+          "round": 22,
+          "order": "reference→candidate",
+          "reference": 1.817723,
+          "candidate": 1.143499
+        },
+        {
+          "round": 23,
+          "order": "candidate→reference",
+          "candidate": 0.649143,
+          "reference": 1.944239
+        },
+        {
+          "round": 24,
+          "order": "reference→candidate",
+          "reference": 1.272209,
+          "candidate": 1.946176
+        },
+        {
+          "round": 25,
+          "order": "candidate→reference",
+          "candidate": 0.647796,
+          "reference": 1.250291
+        },
+        {
+          "round": 26,
+          "order": "reference→candidate",
+          "reference": 1.157281,
+          "candidate": 0.633134
+        },
+        {
+          "round": 27,
+          "order": "candidate→reference",
+          "candidate": 2.273688,
+          "reference": 1.131407
+        },
+        {
+          "round": 28,
+          "order": "reference→candidate",
+          "reference": 4.030103,
+          "candidate": 0.666191
+        },
+        {
+          "round": 29,
+          "order": "candidate→reference",
+          "candidate": 0.671001,
+          "reference": 1.761885
+        },
+        {
+          "round": 30,
+          "order": "reference→candidate",
+          "reference": 1.12937,
+          "candidate": 0.779778
+        },
+        {
+          "round": 31,
+          "order": "candidate→reference",
+          "candidate": 0.73779,
+          "reference": 1.320336
+        },
+        {
+          "round": 32,
+          "order": "reference→candidate",
+          "reference": 1.114596,
+          "candidate": 1.300631
+        },
+        {
+          "round": 33,
+          "order": "candidate→reference",
+          "candidate": 0.618167,
+          "reference": 2.985761
+        },
+        {
+          "round": 34,
+          "order": "reference→candidate",
+          "reference": 1.360157,
+          "candidate": 1.275724
+        },
+        {
+          "round": 35,
+          "order": "candidate→reference",
+          "candidate": 0.643659,
+          "reference": 1.38882
+        },
+        {
+          "round": 36,
+          "order": "reference→candidate",
+          "reference": 1.601939,
+          "candidate": 0.641925
+        },
+        {
+          "round": 37,
+          "order": "candidate→reference",
+          "candidate": 1.069811,
+          "reference": 1.202738
+        },
+        {
+          "round": 38,
+          "order": "reference→candidate",
+          "reference": 1.307835,
+          "candidate": 4.335427
+        },
+        {
+          "round": 39,
+          "order": "candidate→reference",
+          "candidate": 0.635732,
+          "reference": 2.857172
+        }
+      ]
+    },
+    {
+      "size": 1000,
+      "query": "canonical-accent",
+      "text": "  CAFÉ  ",
+      "visible_targets": 928,
+      "result_count": {
+        "reference": 114,
+        "candidate": 114
+      },
+      "reference": {
+        "p50_ms": 1.324457,
+        "p95_ms": 3.575794,
+        "min_ms": 1.040891,
+        "max_ms": 4.66169
+      },
+      "candidate": {
+        "p50_ms": 0.654861,
+        "p95_ms": 1.624542,
+        "min_ms": 0.543943,
+        "max_ms": 2.209532
+      },
+      "paired_delta": {
+        "p50_ms": -0.6565519999999999,
+        "p95_ms": 0.08670800000000001,
+        "min_ms": -4.105649,
+        "max_ms": 0.6552110000000002
+      },
+      "raw": [
+        {
+          "round": 0,
+          "order": "candidate→reference",
+          "candidate": 0.55988,
+          "reference": 1.043923
+        },
+        {
+          "round": 1,
+          "order": "reference→candidate",
+          "reference": 1.375209,
+          "candidate": 0.705321
+        },
+        {
+          "round": 2,
+          "order": "candidate→reference",
+          "candidate": 0.57033,
+          "reference": 1.131066
+        },
+        {
+          "round": 3,
+          "order": "reference→candidate",
+          "reference": 1.062089,
+          "candidate": 1.148797
+        },
+        {
+          "round": 4,
+          "order": "candidate→reference",
+          "candidate": 0.556041,
+          "reference": 4.66169
+        },
+        {
+          "round": 5,
+          "order": "reference→candidate",
+          "reference": 1.04627,
+          "candidate": 1.128634
+        },
+        {
+          "round": 6,
+          "order": "candidate→reference",
+          "candidate": 0.581673,
+          "reference": 2.334441
+        },
+        {
+          "round": 7,
+          "order": "reference→candidate",
+          "reference": 3.827917,
+          "candidate": 0.672096
+        },
+        {
+          "round": 8,
+          "order": "candidate→reference",
+          "candidate": 2.209532,
+          "reference": 2.727604
+        },
+        {
+          "round": 9,
+          "order": "reference→candidate",
+          "reference": 3.28017,
+          "candidate": 0.593834
+        },
+        {
+          "round": 10,
+          "order": "candidate→reference",
+          "candidate": 0.696687,
+          "reference": 1.651569
+        },
+        {
+          "round": 11,
+          "order": "reference→candidate",
+          "reference": 1.948658,
+          "candidate": 0.564973
+        },
+        {
+          "round": 12,
+          "order": "candidate→reference",
+          "candidate": 0.70844,
+          "reference": 2.934608
+        },
+        {
+          "round": 13,
+          "order": "reference→candidate",
+          "reference": 2.779738,
+          "candidate": 0.586445
+        },
+        {
+          "round": 14,
+          "order": "candidate→reference",
+          "candidate": 0.556033,
+          "reference": 1.17835
+        },
+        {
+          "round": 15,
+          "order": "reference→candidate",
+          "reference": 1.64137,
+          "candidate": 0.722344
+        },
+        {
+          "round": 16,
+          "order": "candidate→reference",
+          "candidate": 0.847771,
+          "reference": 2.899045
+        },
+        {
+          "round": 17,
+          "order": "reference→candidate",
+          "reference": 1.173525,
+          "candidate": 0.561316
+        },
+        {
+          "round": 18,
+          "order": "candidate→reference",
+          "candidate": 1.252358,
+          "reference": 2.870277
+        },
+        {
+          "round": 19,
+          "order": "reference→candidate",
+          "reference": 1.543394,
+          "candidate": 0.610233
+        },
+        {
+          "round": 20,
+          "order": "candidate→reference",
+          "candidate": 0.648761,
+          "reference": 1.155165
+        },
+        {
+          "round": 21,
+          "order": "reference→candidate",
+          "reference": 2.006263,
+          "candidate": 0.680943
+        },
+        {
+          "round": 22,
+          "order": "candidate→reference",
+          "candidate": 0.579126,
+          "reference": 1.040891
+        },
+        {
+          "round": 23,
+          "order": "reference→candidate",
+          "reference": 1.338877,
+          "candidate": 0.755522
+        },
+        {
+          "round": 24,
+          "order": "candidate→reference",
+          "candidate": 0.67499,
+          "reference": 2.308951
+        },
+        {
+          "round": 25,
+          "order": "reference→candidate",
+          "reference": 1.316435,
+          "candidate": 0.782818
+        },
+        {
+          "round": 26,
+          "order": "candidate→reference",
+          "candidate": 0.860297,
+          "reference": 1.044295
+        },
+        {
+          "round": 27,
+          "order": "reference→candidate",
+          "reference": 1.324457,
+          "candidate": 0.543943
+        },
+        {
+          "round": 28,
+          "order": "candidate→reference",
+          "candidate": 0.654861,
+          "reference": 1.311413
+        },
+        {
+          "round": 29,
+          "order": "reference→candidate",
+          "reference": 1.059631,
+          "candidate": 0.66019
+        },
+        {
+          "round": 30,
+          "order": "candidate→reference",
+          "candidate": 1.71131,
+          "reference": 1.056099
+        },
+        {
+          "round": 31,
+          "order": "reference→candidate",
+          "reference": 1.273367,
+          "candidate": 1.624542
+        },
+        {
+          "round": 32,
+          "order": "candidate→reference",
+          "candidate": 0.644427,
+          "reference": 1.204642
+        },
+        {
+          "round": 33,
+          "order": "reference→candidate",
+          "reference": 1.083534,
+          "candidate": 0.910461
+        },
+        {
+          "round": 34,
+          "order": "candidate→reference",
+          "candidate": 0.580146,
+          "reference": 1.094852
+        },
+        {
+          "round": 35,
+          "order": "reference→candidate",
+          "reference": 3.575794,
+          "candidate": 0.58076
+        },
+        {
+          "round": 36,
+          "order": "candidate→reference",
+          "candidate": 0.585211,
+          "reference": 3.179793
+        },
+        {
+          "round": 37,
+          "order": "reference→candidate",
+          "reference": 1.325643,
+          "candidate": 0.544472
+        },
+        {
+          "round": 38,
+          "order": "candidate→reference",
+          "candidate": 0.932089,
+          "reference": 1.261478
+        },
+        {
+          "round": 39,
+          "order": "reference→candidate",
+          "reference": 1.165062,
+          "candidate": 0.603914
+        }
+      ]
+    },
+    {
+      "size": 1000,
+      "query": "malayalam-vowel",
+      "text": "കിളി",
+      "visible_targets": 928,
+      "result_count": {
+        "reference": 114,
+        "candidate": 114
+      },
+      "reference": {
+        "p50_ms": 2.184726,
+        "p95_ms": 4.49969,
+        "min_ms": 1.278563,
+        "max_ms": 6.55007
+      },
+      "candidate": {
+        "p50_ms": 0.730016,
+        "p95_ms": 3.273493,
+        "min_ms": 0.528251,
+        "max_ms": 4.816928
+      },
+      "paired_delta": {
+        "p50_ms": -1.1473969999999998,
+        "p95_ms": 1.134303,
+        "min_ms": -4.92631,
+        "max_ms": 3.22213
+      },
+      "raw": [
+        {
+          "round": 0,
+          "order": "reference→candidate",
+          "reference": 4.315768,
+          "candidate": 1.291094
+        },
+        {
+          "round": 1,
+          "order": "candidate→reference",
+          "candidate": 0.546792,
+          "reference": 4.492596
+        },
+        {
+          "round": 2,
+          "order": "reference→candidate",
+          "reference": 1.594798,
+          "candidate": 4.816928
+        },
+        {
+          "round": 3,
+          "order": "candidate→reference",
+          "candidate": 0.553816,
+          "reference": 4.49969
+        },
+        {
+          "round": 4,
+          "order": "reference→candidate",
+          "reference": 4.018789,
+          "candidate": 2.54153
+        },
+        {
+          "round": 5,
+          "order": "candidate→reference",
+          "candidate": 3.619016,
+          "reference": 1.278563
+        },
+        {
+          "round": 6,
+          "order": "reference→candidate",
+          "reference": 3.033266,
+          "candidate": 3.227536
+        },
+        {
+          "round": 7,
+          "order": "candidate→reference",
+          "candidate": 2.593983,
+          "reference": 2.722198
+        },
+        {
+          "round": 8,
+          "order": "reference→candidate",
+          "reference": 1.410416,
+          "candidate": 0.853443
+        },
+        {
+          "round": 9,
+          "order": "candidate→reference",
+          "candidate": 0.913153,
+          "reference": 3.219863
+        },
+        {
+          "round": 10,
+          "order": "reference→candidate",
+          "reference": 1.712445,
+          "candidate": 0.888701
+        },
+        {
+          "round": 11,
+          "order": "candidate→reference",
+          "candidate": 1.808802,
+          "reference": 3.37706
+        },
+        {
+          "round": 12,
+          "order": "reference→candidate",
+          "reference": 3.285738,
+          "candidate": 0.712906
+        },
+        {
+          "round": 13,
+          "order": "candidate→reference",
+          "candidate": 0.617553,
+          "reference": 3.047184
+        },
+        {
+          "round": 14,
+          "order": "reference→candidate",
+          "reference": 5.107556,
+          "candidate": 0.577026
+        },
+        {
+          "round": 15,
+          "order": "candidate→reference",
+          "candidate": 0.72511,
+          "reference": 3.529861
+        },
+        {
+          "round": 16,
+          "order": "reference→candidate",
+          "reference": 6.55007,
+          "candidate": 1.62376
+        },
+        {
+          "round": 17,
+          "order": "candidate→reference",
+          "candidate": 3.273493,
+          "reference": 2.184726
+        },
+        {
+          "round": 18,
+          "order": "reference→candidate",
+          "reference": 1.396622,
+          "candidate": 0.931055
+        },
+        {
+          "round": 19,
+          "order": "candidate→reference",
+          "candidate": 1.245926,
+          "reference": 1.457964
+        },
+        {
+          "round": 20,
+          "order": "reference→candidate",
+          "reference": 2.36957,
+          "candidate": 0.533058
+        },
+        {
+          "round": 21,
+          "order": "candidate→reference",
+          "candidate": 0.535356,
+          "reference": 2.465011
+        },
+        {
+          "round": 22,
+          "order": "reference→candidate",
+          "reference": 1.406328,
+          "candidate": 1.237188
+        },
+        {
+          "round": 23,
+          "order": "candidate→reference",
+          "candidate": 0.569409,
+          "reference": 1.385222
+        },
+        {
+          "round": 24,
+          "order": "reference→candidate",
+          "reference": 2.961506,
+          "candidate": 0.652589
+        },
+        {
+          "round": 25,
+          "order": "candidate→reference",
+          "candidate": 0.531197,
+          "reference": 1.678594
+        },
+        {
+          "round": 26,
+          "order": "reference→candidate",
+          "reference": 1.539999,
+          "candidate": 0.528251
+        },
+        {
+          "round": 27,
+          "order": "candidate→reference",
+          "candidate": 1.038484,
+          "reference": 1.440885
+        },
+        {
+          "round": 28,
+          "order": "reference→candidate",
+          "reference": 1.424477,
+          "candidate": 1.046811
+        },
+        {
+          "round": 29,
+          "order": "candidate→reference",
+          "candidate": 0.596512,
+          "reference": 1.430372
+        },
+        {
+          "round": 30,
+          "order": "reference→candidate",
+          "reference": 1.980909,
+          "candidate": 0.558269
+        },
+        {
+          "round": 31,
+          "order": "candidate→reference",
+          "candidate": 0.893101,
+          "reference": 1.474435
+        },
+        {
+          "round": 32,
+          "order": "reference→candidate",
+          "reference": 1.375779,
+          "candidate": 0.548835
+        },
+        {
+          "round": 33,
+          "order": "candidate→reference",
+          "candidate": 0.555099,
+          "reference": 2.393157
+        },
+        {
+          "round": 34,
+          "order": "reference→candidate",
+          "reference": 3.60287,
+          "candidate": 0.67609
+        },
+        {
+          "round": 35,
+          "order": "candidate→reference",
+          "candidate": 1.46403,
+          "reference": 1.3275
+        },
+        {
+          "round": 36,
+          "order": "reference→candidate",
+          "reference": 1.419606,
+          "candidate": 0.730016
+        },
+        {
+          "round": 37,
+          "order": "candidate→reference",
+          "candidate": 2.450384,
+          "reference": 1.316081
+        },
+        {
+          "round": 38,
+          "order": "reference→candidate",
+          "reference": 3.831366,
+          "candidate": 0.632304
+        },
+        {
+          "round": 39,
+          "order": "candidate→reference",
+          "candidate": 0.607783,
+          "reference": 2.375513
+        }
+      ]
+    },
+    {
+      "size": 1000,
+      "query": "no-match",
+      "text": "zzqxv",
+      "visible_targets": 928,
+      "result_count": {
+        "reference": 0,
+        "candidate": 0
+      },
+      "reference": {
+        "p50_ms": 1.290719,
+        "p95_ms": 2.853301,
+        "min_ms": 1.036568,
+        "max_ms": 3.637814
+      },
+      "candidate": {
+        "p50_ms": 0.572622,
+        "p95_ms": 3.267834,
+        "min_ms": 0.509007,
+        "max_ms": 3.495093
+      },
+      "paired_delta": {
+        "p50_ms": -0.69922,
+        "p95_ms": 0.9106520000000002,
+        "min_ms": -3.115798,
+        "max_ms": 2.4240069999999996
+      },
+      "raw": [
+        {
+          "round": 0,
+          "order": "candidate→reference",
+          "candidate": 0.513129,
+          "reference": 2.395936
+        },
+        {
+          "round": 1,
+          "order": "reference→candidate",
+          "reference": 1.830346,
+          "candidate": 0.519481
+        },
+        {
+          "round": 2,
+          "order": "candidate→reference",
+          "candidate": 0.531968,
+          "reference": 1.231188
+        },
+        {
+          "round": 3,
+          "order": "reference→candidate",
+          "reference": 1.640051,
+          "candidate": 0.702165
+        },
+        {
+          "round": 4,
+          "order": "candidate→reference",
+          "candidate": 3.267834,
+          "reference": 2.357182
+        },
+        {
+          "round": 5,
+          "order": "reference→candidate",
+          "reference": 1.04862,
+          "candidate": 3.382
+        },
+        {
+          "round": 6,
+          "order": "candidate→reference",
+          "candidate": 0.522016,
+          "reference": 3.637814
+        },
+        {
+          "round": 7,
+          "order": "reference→candidate",
+          "reference": 1.19654,
+          "candidate": 0.544727
+        },
+        {
+          "round": 8,
+          "order": "candidate→reference",
+          "candidate": 0.897026,
+          "reference": 3.20834
+        },
+        {
+          "round": 9,
+          "order": "reference→candidate",
+          "reference": 1.283862,
+          "candidate": 0.643518
+        },
+        {
+          "round": 10,
+          "order": "candidate→reference",
+          "candidate": 0.588037,
+          "reference": 1.732384
+        },
+        {
+          "round": 11,
+          "order": "reference→candidate",
+          "reference": 1.418187,
+          "candidate": 0.575049
+        },
+        {
+          "round": 12,
+          "order": "candidate→reference",
+          "candidate": 0.716733,
+          "reference": 2.436457
+        },
+        {
+          "round": 13,
+          "order": "reference→candidate",
+          "reference": 1.108059,
+          "candidate": 0.543347
+        },
+        {
+          "round": 14,
+          "order": "candidate→reference",
+          "candidate": 0.563517,
+          "reference": 2.853301
+        },
+        {
+          "round": 15,
+          "order": "reference→candidate",
+          "reference": 2.480467,
+          "candidate": 2.779756
+        },
+        {
+          "round": 16,
+          "order": "candidate→reference",
+          "candidate": 1.327158,
+          "reference": 2.843015
+        },
+        {
+          "round": 17,
+          "order": "reference→candidate",
+          "reference": 1.124798,
+          "candidate": 0.589645
+        },
+        {
+          "round": 18,
+          "order": "candidate→reference",
+          "candidate": 1.756925,
+          "reference": 1.107185
+        },
+        {
+          "round": 19,
+          "order": "reference→candidate",
+          "reference": 1.39516,
+          "candidate": 0.553884
+        },
+        {
+          "round": 20,
+          "order": "candidate→reference",
+          "candidate": 0.572622,
+          "reference": 2.262508
+        },
+        {
+          "round": 21,
+          "order": "reference→candidate",
+          "reference": 1.254886,
+          "candidate": 0.666128
+        },
+        {
+          "round": 22,
+          "order": "candidate→reference",
+          "candidate": 0.584793,
+          "reference": 1.325884
+        },
+        {
+          "round": 23,
+          "order": "reference→candidate",
+          "reference": 1.680905,
+          "candidate": 0.56593
+        },
+        {
+          "round": 24,
+          "order": "candidate→reference",
+          "candidate": 0.555727,
+          "reference": 1.078158
+        },
+        {
+          "round": 25,
+          "order": "reference→candidate",
+          "reference": 1.331944,
+          "candidate": 0.546156
+        },
+        {
+          "round": 26,
+          "order": "candidate→reference",
+          "candidate": 0.625177,
+          "reference": 1.400068
+        },
+        {
+          "round": 27,
+          "order": "reference→candidate",
+          "reference": 1.036568,
+          "candidate": 1.412062
+        },
+        {
+          "round": 28,
+          "order": "candidate→reference",
+          "candidate": 0.5256,
+          "reference": 1.060966
+        },
+        {
+          "round": 29,
+          "order": "reference→candidate",
+          "reference": 1.070378,
+          "candidate": 0.566786
+        },
+        {
+          "round": 30,
+          "order": "candidate→reference",
+          "candidate": 0.512052,
+          "reference": 1.064259
+        },
+        {
+          "round": 31,
+          "order": "reference→candidate",
+          "reference": 1.066956,
+          "candidate": 0.644521
+        },
+        {
+          "round": 32,
+          "order": "candidate→reference",
+          "candidate": 0.509007,
+          "reference": 2.144034
+        },
+        {
+          "round": 33,
+          "order": "reference→candidate",
+          "reference": 1.151643,
+          "candidate": 0.518812
+        },
+        {
+          "round": 34,
+          "order": "candidate→reference",
+          "candidate": 0.720581,
+          "reference": 1.03662
+        },
+        {
+          "round": 35,
+          "order": "reference→candidate",
+          "reference": 1.112357,
+          "candidate": 0.534755
+        },
+        {
+          "round": 36,
+          "order": "candidate→reference",
+          "candidate": 0.570814,
+          "reference": 1.187834
+        },
+        {
+          "round": 37,
+          "order": "reference→candidate",
+          "reference": 1.290719,
+          "candidate": 0.538916
+        },
+        {
+          "round": 38,
+          "order": "candidate→reference",
+          "candidate": 0.602522,
+          "reference": 2.753142
+        },
+        {
+          "round": 39,
+          "order": "reference→candidate",
+          "reference": 1.071086,
+          "candidate": 3.495093
+        }
+      ]
+    },
+    {
+      "size": 5000,
+      "query": "exact-en",
+      "text": "Settings",
+      "visible_targets": 4759,
+      "result_count": {
+        "reference": 605,
+        "candidate": 605
+      },
+      "reference": {
+        "p50_ms": 9.890432,
+        "p95_ms": 15.325476,
+        "min_ms": 6.411082,
+        "max_ms": 24.287214
+      },
+      "candidate": {
+        "p50_ms": 4.909002,
+        "p95_ms": 8.153033,
+        "min_ms": 2.870851,
+        "max_ms": 10.782119
+      },
+      "paired_delta": {
+        "p50_ms": -5.130432000000001,
+        "p95_ms": -1.5020800000000003,
+        "min_ms": -18.095999999999997,
+        "max_ms": -0.9301369999999993
+      },
+      "raw": [
+        {
+          "round": 0,
+          "order": "reference→candidate",
+          "reference": 13.106059,
+          "candidate": 6.973796
+        },
+        {
+          "round": 1,
+          "order": "candidate→reference",
+          "candidate": 7.273951,
+          "reference": 13.772136
+        },
+        {
+          "round": 2,
+          "order": "reference→candidate",
+          "reference": 14.377866,
+          "candidate": 10.782119
+        },
+        {
+          "round": 3,
+          "order": "candidate→reference",
+          "candidate": 5.792644,
+          "reference": 12.720752
+        },
+        {
+          "round": 4,
+          "order": "reference→candidate",
+          "reference": 13.29737,
+          "candidate": 7.582906
+        },
+        {
+          "round": 5,
+          "order": "candidate→reference",
+          "candidate": 7.032398,
+          "reference": 11.817845
+        },
+        {
+          "round": 6,
+          "order": "reference→candidate",
+          "reference": 11.793715,
+          "candidate": 4.025232
+        },
+        {
+          "round": 7,
+          "order": "candidate→reference",
+          "candidate": 7.063285,
+          "reference": 12.608842
+        },
+        {
+          "round": 8,
+          "order": "reference→candidate",
+          "reference": 15.345289,
+          "candidate": 4.856943
+        },
+        {
+          "round": 9,
+          "order": "candidate→reference",
+          "candidate": 3.162363,
+          "reference": 15.276651
+        },
+        {
+          "round": 10,
+          "order": "reference→candidate",
+          "reference": 11.080879,
+          "candidate": 8.153033
+        },
+        {
+          "round": 11,
+          "order": "candidate→reference",
+          "candidate": 5.01016,
+          "reference": 12.693806
+        },
+        {
+          "round": 12,
+          "order": "reference→candidate",
+          "reference": 8.623977,
+          "candidate": 6.329366
+        },
+        {
+          "round": 13,
+          "order": "candidate→reference",
+          "candidate": 3.141756,
+          "reference": 15.325476
+        },
+        {
+          "round": 14,
+          "order": "reference→candidate",
+          "reference": 13.384374,
+          "candidate": 5.581439
+        },
+        {
+          "round": 15,
+          "order": "candidate→reference",
+          "candidate": 9.033136,
+          "reference": 10.620524
+        },
+        {
+          "round": 16,
+          "order": "reference→candidate",
+          "reference": 24.287214,
+          "candidate": 6.191214
+        },
+        {
+          "round": 17,
+          "order": "candidate→reference",
+          "candidate": 3.408419,
+          "reference": 9.777382
+        },
+        {
+          "round": 18,
+          "order": "reference→candidate",
+          "reference": 9.750805,
+          "candidate": 4.674107
+        },
+        {
+          "round": 19,
+          "order": "candidate→reference",
+          "candidate": 3.29088,
+          "reference": 12.292879
+        },
+        {
+          "round": 20,
+          "order": "reference→candidate",
+          "reference": 10.947642,
+          "candidate": 4.242626
+        },
+        {
+          "round": 21,
+          "order": "candidate→reference",
+          "candidate": 3.321694,
+          "reference": 6.578316
+        },
+        {
+          "round": 22,
+          "order": "reference→candidate",
+          "reference": 7.983949,
+          "candidate": 5.658238
+        },
+        {
+          "round": 23,
+          "order": "candidate→reference",
+          "candidate": 5.955925,
+          "reference": 7.194127
+        },
+        {
+          "round": 24,
+          "order": "reference→candidate",
+          "reference": 8.822159,
+          "candidate": 3.011784
+        },
+        {
+          "round": 25,
+          "order": "candidate→reference",
+          "candidate": 5.48099,
+          "reference": 7.02298
+        },
+        {
+          "round": 26,
+          "order": "reference→candidate",
+          "reference": 8.645484,
+          "candidate": 3.184672
+        },
+        {
+          "round": 27,
+          "order": "candidate→reference",
+          "candidate": 3.406806,
+          "reference": 8.537238
+        },
+        {
+          "round": 28,
+          "order": "reference→candidate",
+          "reference": 7.424877,
+          "candidate": 5.003499
+        },
+        {
+          "round": 29,
+          "order": "candidate→reference",
+          "candidate": 4.541563,
+          "reference": 7.015497
+        },
+        {
+          "round": 30,
+          "order": "reference→candidate",
+          "reference": 8.832201,
+          "candidate": 3.513962
+        },
+        {
+          "round": 31,
+          "order": "candidate→reference",
+          "candidate": 5.187852,
+          "reference": 9.890432
+        },
+        {
+          "round": 32,
+          "order": "reference→candidate",
+          "reference": 6.411082,
+          "candidate": 4.909002
+        },
+        {
+          "round": 33,
+          "order": "candidate→reference",
+          "candidate": 3.045205,
+          "reference": 7.531362
+        },
+        {
+          "round": 34,
+          "order": "reference→candidate",
+          "reference": 8.152494,
+          "candidate": 4.781943
+        },
+        {
+          "round": 35,
+          "order": "candidate→reference",
+          "candidate": 5.569518,
+          "reference": 6.499655
+        },
+        {
+          "round": 36,
+          "order": "reference→candidate",
+          "reference": 7.152329,
+          "candidate": 2.870851
+        },
+        {
+          "round": 37,
+          "order": "candidate→reference",
+          "candidate": 4.852985,
+          "reference": 12.17028
+        },
+        {
+          "round": 38,
+          "order": "reference→candidate",
+          "reference": 7.165841,
+          "candidate": 4.838371
+        },
+        {
+          "round": 39,
+          "order": "candidate→reference",
+          "candidate": 6.238692,
+          "reference": 10.366843
+        }
+      ]
+    },
+    {
+      "size": 5000,
+      "query": "prefix-en",
+      "text": "set",
+      "visible_targets": 4759,
+      "result_count": {
+        "reference": 1198,
+        "candidate": 1198
+      },
+      "reference": {
+        "p50_ms": 9.500353,
+        "p95_ms": 15.420877,
+        "min_ms": 5.939381,
+        "max_ms": 18.314686
+      },
+      "candidate": {
+        "p50_ms": 5.667406,
+        "p95_ms": 8.776598,
+        "min_ms": 3.22524,
+        "max_ms": 10.102788
+      },
+      "paired_delta": {
+        "p50_ms": -4.756684,
+        "p95_ms": -0.7246260000000007,
+        "min_ms": -14.364364999999998,
+        "max_ms": 2.9548900000000007
+      },
+      "raw": [
+        {
+          "round": 0,
+          "order": "candidate→reference",
+          "candidate": 8.776598,
+          "reference": 12.063843
+        },
+        {
+          "round": 1,
+          "order": "reference→candidate",
+          "reference": 11.336665,
+          "candidate": 7.775641
+        },
+        {
+          "round": 2,
+          "order": "candidate→reference",
+          "candidate": 7.96392,
+          "reference": 14.458321
+        },
+        {
+          "round": 3,
+          "order": "reference→candidate",
+          "reference": 15.420877,
+          "candidate": 6.877456
+        },
+        {
+          "round": 4,
+          "order": "candidate→reference",
+          "candidate": 5.331389,
+          "reference": 12.350028
+        },
+        {
+          "round": 5,
+          "order": "reference→candidate",
+          "reference": 12.205979,
+          "candidate": 7.176123
+        },
+        {
+          "round": 6,
+          "order": "candidate→reference",
+          "candidate": 6.306446,
+          "reference": 13.536025
+        },
+        {
+          "round": 7,
+          "order": "reference→candidate",
+          "reference": 10.720153,
+          "candidate": 8.198859
+        },
+        {
+          "round": 8,
+          "order": "candidate→reference",
+          "candidate": 6.930488,
+          "reference": 12.040204
+        },
+        {
+          "round": 9,
+          "order": "reference→candidate",
+          "reference": 9.222728,
+          "candidate": 6.840445
+        },
+        {
+          "round": 10,
+          "order": "candidate→reference",
+          "candidate": 5.596876,
+          "reference": 15.684015
+        },
+        {
+          "round": 11,
+          "order": "reference→candidate",
+          "reference": 13.18685,
+          "candidate": 7.620211
+        },
+        {
+          "round": 12,
+          "order": "candidate→reference",
+          "candidate": 5.667406,
+          "reference": 14.39125
+        },
+        {
+          "round": 13,
+          "order": "reference→candidate",
+          "reference": 18.314686,
+          "candidate": 3.950321
+        },
+        {
+          "round": 14,
+          "order": "candidate→reference",
+          "candidate": 5.743161,
+          "reference": 14.020593
+        },
+        {
+          "round": 15,
+          "order": "reference→candidate",
+          "reference": 12.184405,
+          "candidate": 10.102788
+        },
+        {
+          "round": 16,
+          "order": "candidate→reference",
+          "candidate": 7.920082,
+          "reference": 13.590007
+        },
+        {
+          "round": 17,
+          "order": "reference→candidate",
+          "reference": 9.147341,
+          "candidate": 8.422715
+        },
+        {
+          "round": 18,
+          "order": "candidate→reference",
+          "candidate": 6.214665,
+          "reference": 8.217203
+        },
+        {
+          "round": 19,
+          "order": "reference→candidate",
+          "reference": 6.885352,
+          "candidate": 6.107465
+        },
+        {
+          "round": 20,
+          "order": "candidate→reference",
+          "candidate": 5.527284,
+          "reference": 8.823393
+        },
+        {
+          "round": 21,
+          "order": "reference→candidate",
+          "reference": 8.25072,
+          "candidate": 3.244568
+        },
+        {
+          "round": 22,
+          "order": "candidate→reference",
+          "candidate": 4.842022,
+          "reference": 6.97776
+        },
+        {
+          "round": 23,
+          "order": "reference→candidate",
+          "reference": 9.500353,
+          "candidate": 3.552118
+        },
+        {
+          "round": 24,
+          "order": "candidate→reference",
+          "candidate": 4.638058,
+          "reference": 7.026493
+        },
+        {
+          "round": 25,
+          "order": "reference→candidate",
+          "reference": 8.483778,
+          "candidate": 3.291143
+        },
+        {
+          "round": 26,
+          "order": "candidate→reference",
+          "candidate": 3.530039,
+          "reference": 8.620729
+        },
+        {
+          "round": 27,
+          "order": "reference→candidate",
+          "reference": 6.78445,
+          "candidate": 4.713932
+        },
+        {
+          "round": 28,
+          "order": "candidate→reference",
+          "candidate": 3.511745,
+          "reference": 7.767999
+        },
+        {
+          "round": 29,
+          "order": "reference→candidate",
+          "reference": 11.254219,
+          "candidate": 6.444643
+        },
+        {
+          "round": 30,
+          "order": "candidate→reference",
+          "candidate": 4.529948,
+          "reference": 9.884542
+        },
+        {
+          "round": 31,
+          "order": "reference→candidate",
+          "reference": 11.561604,
+          "candidate": 3.386702
+        },
+        {
+          "round": 32,
+          "order": "candidate→reference",
+          "candidate": 4.656871,
+          "reference": 8.322168
+        },
+        {
+          "round": 33,
+          "order": "reference→candidate",
+          "reference": 6.743488,
+          "candidate": 3.484406
+        },
+        {
+          "round": 34,
+          "order": "candidate→reference",
+          "candidate": 6.437109,
+          "reference": 5.939381
+        },
+        {
+          "round": 35,
+          "order": "reference→candidate",
+          "reference": 6.83896,
+          "candidate": 5.465459
+        },
+        {
+          "round": 36,
+          "order": "candidate→reference",
+          "candidate": 3.598707,
+          "reference": 7.641617
+        },
+        {
+          "round": 37,
+          "order": "reference→candidate",
+          "reference": 7.981924,
+          "candidate": 3.22524
+        },
+        {
+          "round": 38,
+          "order": "candidate→reference",
+          "candidate": 7.354459,
+          "reference": 10.159525
+        },
+        {
+          "round": 39,
+          "order": "reference→candidate",
+          "reference": 6.548634,
+          "candidate": 9.503524
+        }
+      ]
+    },
+    {
+      "size": 5000,
+      "query": "fuzzy-en",
+      "text": "sng",
+      "visible_targets": 4759,
+      "result_count": {
+        "reference": 1193,
+        "candidate": 1193
+      },
+      "reference": {
+        "p50_ms": 10.807402,
+        "p95_ms": 16.255956,
+        "min_ms": 6.151593,
+        "max_ms": 51.144799
+      },
+      "candidate": {
+        "p50_ms": 5.700156,
+        "p95_ms": 10.061465,
+        "min_ms": 3.65738,
+        "max_ms": 26.943406
+      },
+      "paired_delta": {
+        "p50_ms": -5.374135,
+        "p95_ms": -1.4005609999999997,
+        "min_ms": -24.201393,
+        "max_ms": 0.5525399999999996
+      },
+      "raw": [
+        {
+          "round": 0,
+          "order": "reference→candidate",
+          "reference": 16.255956,
+          "candidate": 8.217206
+        },
+        {
+          "round": 1,
+          "order": "candidate→reference",
+          "candidate": 9.978713,
+          "reference": 14.025582
+        },
+        {
+          "round": 2,
+          "order": "reference→candidate",
+          "reference": 15.678959,
+          "candidate": 8.590921
+        },
+        {
+          "round": 3,
+          "order": "candidate→reference",
+          "candidate": 8.711991,
+          "reference": 14.617179
+        },
+        {
+          "round": 4,
+          "order": "reference→candidate",
+          "reference": 15.83947,
+          "candidate": 10.552625
+        },
+        {
+          "round": 5,
+          "order": "candidate→reference",
+          "candidate": 7.795472,
+          "reference": 14.1879
+        },
+        {
+          "round": 6,
+          "order": "reference→candidate",
+          "reference": 21.258282,
+          "candidate": 5.273201
+        },
+        {
+          "round": 7,
+          "order": "candidate→reference",
+          "candidate": 26.943406,
+          "reference": 51.144799
+        },
+        {
+          "round": 8,
+          "order": "reference→candidate",
+          "reference": 14.169175,
+          "candidate": 9.275272
+        },
+        {
+          "round": 9,
+          "order": "candidate→reference",
+          "candidate": 5.267221,
+          "reference": 12.579636
+        },
+        {
+          "round": 10,
+          "order": "reference→candidate",
+          "reference": 11.634879,
+          "candidate": 7.508176
+        },
+        {
+          "round": 11,
+          "order": "candidate→reference",
+          "candidate": 9.419928,
+          "reference": 12.774917
+        },
+        {
+          "round": 12,
+          "order": "reference→candidate",
+          "reference": 9.771248,
+          "candidate": 8.573919
+        },
+        {
+          "round": 13,
+          "order": "candidate→reference",
+          "candidate": 5.700156,
+          "reference": 14.615873
+        },
+        {
+          "round": 14,
+          "order": "reference→candidate",
+          "reference": 9.169326,
+          "candidate": 7.246762
+        },
+        {
+          "round": 15,
+          "order": "candidate→reference",
+          "candidate": 8.034505,
+          "reference": 12.868533
+        },
+        {
+          "round": 16,
+          "order": "reference→candidate",
+          "reference": 15.911941,
+          "candidate": 10.061465
+        },
+        {
+          "round": 17,
+          "order": "candidate→reference",
+          "candidate": 5.476367,
+          "reference": 10.016463
+        },
+        {
+          "round": 18,
+          "order": "reference→candidate",
+          "reference": 13.556322,
+          "candidate": 6.565945
+        },
+        {
+          "round": 19,
+          "order": "candidate→reference",
+          "candidate": 6.747143,
+          "reference": 10.247179
+        },
+        {
+          "round": 20,
+          "order": "reference→candidate",
+          "reference": 10.943513,
+          "candidate": 3.966137
+        },
+        {
+          "round": 21,
+          "order": "candidate→reference",
+          "candidate": 4.549466,
+          "reference": 8.98778
+        },
+        {
+          "round": 22,
+          "order": "reference→candidate",
+          "reference": 9.198288,
+          "candidate": 3.824153
+        },
+        {
+          "round": 23,
+          "order": "candidate→reference",
+          "candidate": 4.062755,
+          "reference": 7.131926
+        },
+        {
+          "round": 24,
+          "order": "reference→candidate",
+          "reference": 6.48977,
+          "candidate": 4.825148
+        },
+        {
+          "round": 25,
+          "order": "candidate→reference",
+          "candidate": 4.279887,
+          "reference": 10.807402
+        },
+        {
+          "round": 26,
+          "order": "reference→candidate",
+          "reference": 9.695718,
+          "candidate": 6.342388
+        },
+        {
+          "round": 27,
+          "order": "candidate→reference",
+          "candidate": 4.961047,
+          "reference": 8.358473
+        },
+        {
+          "round": 28,
+          "order": "reference→candidate",
+          "reference": 7.909205,
+          "candidate": 4.580763
+        },
+        {
+          "round": 29,
+          "order": "candidate→reference",
+          "candidate": 3.91093,
+          "reference": 10.866895
+        },
+        {
+          "round": 30,
+          "order": "reference→candidate",
+          "reference": 10.240697,
+          "candidate": 3.947505
+        },
+        {
+          "round": 31,
+          "order": "candidate→reference",
+          "candidate": 3.903378,
+          "reference": 8.861863
+        },
+        {
+          "round": 32,
+          "order": "reference→candidate",
+          "reference": 7.083851,
+          "candidate": 5.68329
+        },
+        {
+          "round": 33,
+          "order": "candidate→reference",
+          "candidate": 3.65738,
+          "reference": 10.072015
+        },
+        {
+          "round": 34,
+          "order": "reference→candidate",
+          "reference": 9.205012,
+          "candidate": 3.744647
+        },
+        {
+          "round": 35,
+          "order": "candidate→reference",
+          "candidate": 4.388646,
+          "reference": 9.637515
+        },
+        {
+          "round": 36,
+          "order": "reference→candidate",
+          "reference": 6.151593,
+          "candidate": 6.704133
+        },
+        {
+          "round": 37,
+          "order": "candidate→reference",
+          "candidate": 4.254094,
+          "reference": 9.714407
+        },
+        {
+          "round": 38,
+          "order": "reference→candidate",
+          "reference": 13.887641,
+          "candidate": 7.517458
+        },
+        {
+          "round": 39,
+          "order": "candidate→reference",
+          "candidate": 6.634134,
+          "reference": 12.896588
+        }
+      ]
+    },
+    {
+      "size": 5000,
+      "query": "canonical-accent",
+      "text": "  CAFÉ  ",
+      "visible_targets": 4759,
+      "result_count": {
+        "reference": 593,
+        "candidate": 593
+      },
+      "reference": {
+        "p50_ms": 9.280782,
+        "p95_ms": 15.735044,
+        "min_ms": 5.655424,
+        "max_ms": 34.236563
+      },
+      "candidate": {
+        "p50_ms": 5.292159,
+        "p95_ms": 8.576225,
+        "min_ms": 3.102273,
+        "max_ms": 14.702911
+      },
+      "paired_delta": {
+        "p50_ms": -4.072545999999999,
+        "p95_ms": -0.5954999999999995,
+        "min_ms": -19.533651999999996,
+        "max_ms": 0.5505820000000003
+      },
+      "raw": [
+        {
+          "round": 0,
+          "order": "candidate→reference",
+          "candidate": 8.576225,
+          "reference": 15.438529
+        },
+        {
+          "round": 1,
+          "order": "reference→candidate",
+          "reference": 14.143996,
+          "candidate": 9.530093
+        },
+        {
+          "round": 2,
+          "order": "candidate→reference",
+          "candidate": 4.549006,
+          "reference": 10.512741
+        },
+        {
+          "round": 3,
+          "order": "reference→candidate",
+          "reference": 13.438219,
+          "candidate": 8.106089
+        },
+        {
+          "round": 4,
+          "order": "candidate→reference",
+          "candidate": 6.540237,
+          "reference": 15.019898
+        },
+        {
+          "round": 5,
+          "order": "reference→candidate",
+          "reference": 10.409037,
+          "candidate": 7.285563
+        },
+        {
+          "round": 6,
+          "order": "candidate→reference",
+          "candidate": 7.629017,
+          "reference": 12.216507
+        },
+        {
+          "round": 7,
+          "order": "reference→candidate",
+          "reference": 14.898278,
+          "candidate": 5.030075
+        },
+        {
+          "round": 8,
+          "order": "candidate→reference",
+          "candidate": 7.939192,
+          "reference": 10.606275
+        },
+        {
+          "round": 9,
+          "order": "reference→candidate",
+          "reference": 11.01454,
+          "candidate": 6.884094
+        },
+        {
+          "round": 10,
+          "order": "candidate→reference",
+          "candidate": 8.571589,
+          "reference": 9.280782
+        },
+        {
+          "round": 11,
+          "order": "reference→candidate",
+          "reference": 12.895691,
+          "candidate": 5.456264
+        },
+        {
+          "round": 12,
+          "order": "candidate→reference",
+          "candidate": 5.880442,
+          "reference": 13.525303
+        },
+        {
+          "round": 13,
+          "order": "reference→candidate",
+          "reference": 12.517139,
+          "candidate": 6.107589
+        },
+        {
+          "round": 14,
+          "order": "candidate→reference",
+          "candidate": 5.292159,
+          "reference": 15.735044
+        },
+        {
+          "round": 15,
+          "order": "reference→candidate",
+          "reference": 15.917636,
+          "candidate": 5.388633
+        },
+        {
+          "round": 16,
+          "order": "candidate→reference",
+          "candidate": 14.702911,
+          "reference": 34.236563
+        },
+        {
+          "round": 17,
+          "order": "reference→candidate",
+          "reference": 9.664657,
+          "candidate": 5.208811
+        },
+        {
+          "round": 18,
+          "order": "candidate→reference",
+          "candidate": 5.43625,
+          "reference": 9.397446
+        },
+        {
+          "round": 19,
+          "order": "reference→candidate",
+          "reference": 7.120269,
+          "candidate": 4.054695
+        },
+        {
+          "round": 20,
+          "order": "candidate→reference",
+          "candidate": 3.669905,
+          "reference": 10.104985
+        },
+        {
+          "round": 21,
+          "order": "reference→candidate",
+          "reference": 8.1924,
+          "candidate": 4.119854
+        },
+        {
+          "round": 22,
+          "order": "candidate→reference",
+          "candidate": 5.254996,
+          "reference": 9.373453
+        },
+        {
+          "round": 23,
+          "order": "reference→candidate",
+          "reference": 6.109498,
+          "candidate": 3.103287
+        },
+        {
+          "round": 24,
+          "order": "candidate→reference",
+          "candidate": 6.206006,
+          "reference": 5.655424
+        },
+        {
+          "round": 25,
+          "order": "reference→candidate",
+          "reference": 8.646939,
+          "candidate": 4.593074
+        },
+        {
+          "round": 26,
+          "order": "candidate→reference",
+          "candidate": 5.897065,
+          "reference": 6.688334
+        },
+        {
+          "round": 27,
+          "order": "reference→candidate",
+          "reference": 8.136219,
+          "candidate": 4.735298
+        },
+        {
+          "round": 28,
+          "order": "candidate→reference",
+          "candidate": 3.569916,
+          "reference": 6.288525
+        },
+        {
+          "round": 29,
+          "order": "reference→candidate",
+          "reference": 7.059626,
+          "candidate": 6.72002
+        },
+        {
+          "round": 30,
+          "order": "candidate→reference",
+          "candidate": 3.102273,
+          "reference": 7.446012
+        },
+        {
+          "round": 31,
+          "order": "reference→candidate",
+          "reference": 6.302841,
+          "candidate": 3.845827
+        },
+        {
+          "round": 32,
+          "order": "candidate→reference",
+          "candidate": 3.157363,
+          "reference": 8.597663
+        },
+        {
+          "round": 33,
+          "order": "reference→candidate",
+          "reference": 6.840368,
+          "candidate": 4.583001
+        },
+        {
+          "round": 34,
+          "order": "candidate→reference",
+          "candidate": 3.196383,
+          "reference": 6.706899
+        },
+        {
+          "round": 35,
+          "order": "reference→candidate",
+          "reference": 8.40442,
+          "candidate": 4.452823
+        },
+        {
+          "round": 36,
+          "order": "candidate→reference",
+          "candidate": 6.086387,
+          "reference": 7.348651
+        },
+        {
+          "round": 37,
+          "order": "reference→candidate",
+          "reference": 7.387589,
+          "candidate": 3.61374
+        },
+        {
+          "round": 38,
+          "order": "candidate→reference",
+          "candidate": 4.028623,
+          "reference": 7.513229
+        },
+        {
+          "round": 39,
+          "order": "reference→candidate",
+          "reference": 7.614329,
+          "candidate": 7.018829
+        }
+      ]
+    },
+    {
+      "size": 5000,
+      "query": "malayalam-vowel",
+      "text": "കിളി",
+      "visible_targets": 4759,
+      "result_count": {
+        "reference": 596,
+        "candidate": 596
+      },
+      "reference": {
+        "p50_ms": 11.866584,
+        "p95_ms": 17.555553,
+        "min_ms": 7.880857,
+        "max_ms": 39.178441
+      },
+      "candidate": {
+        "p50_ms": 4.900534,
+        "p95_ms": 7.966434,
+        "min_ms": 3.150837,
+        "max_ms": 29.09864
+      },
+      "paired_delta": {
+        "p50_ms": -7.270435,
+        "p95_ms": -4.396864999999999,
+        "min_ms": -11.960452000000002,
+        "max_ms": -2.8337650000000005
+      },
+      "raw": [
+        {
+          "round": 0,
+          "order": "reference→candidate",
+          "reference": 14.921418,
+          "candidate": 6.845531
+        },
+        {
+          "round": 1,
+          "order": "candidate→reference",
+          "candidate": 7.308439,
+          "reference": 16.555619
+        },
+        {
+          "round": 2,
+          "order": "reference→candidate",
+          "reference": 17.555553,
+          "candidate": 6.604553
+        },
+        {
+          "round": 3,
+          "order": "candidate→reference",
+          "candidate": 6.843867,
+          "reference": 15.310594
+        },
+        {
+          "round": 4,
+          "order": "reference→candidate",
+          "reference": 13.523714,
+          "candidate": 5.691729
+        },
+        {
+          "round": 5,
+          "order": "candidate→reference",
+          "candidate": 7.890086,
+          "reference": 14.172035
+        },
+        {
+          "round": 6,
+          "order": "reference→candidate",
+          "reference": 11.866584,
+          "candidate": 6.1269
+        },
+        {
+          "round": 7,
+          "order": "candidate→reference",
+          "candidate": 29.09864,
+          "reference": 39.178441
+        },
+        {
+          "round": 8,
+          "order": "reference→candidate",
+          "reference": 15.092261,
+          "candidate": 5.212092
+        },
+        {
+          "round": 9,
+          "order": "candidate→reference",
+          "candidate": 7.221647,
+          "reference": 17.372045
+        },
+        {
+          "round": 10,
+          "order": "reference→candidate",
+          "reference": 15.221857,
+          "candidate": 7.951422
+        },
+        {
+          "round": 11,
+          "order": "candidate→reference",
+          "candidate": 8.907375,
+          "reference": 14.914165
+        },
+        {
+          "round": 12,
+          "order": "reference→candidate",
+          "reference": 12.399238,
+          "candidate": 7.966434
+        },
+        {
+          "round": 13,
+          "order": "candidate→reference",
+          "candidate": 6.945339,
+          "reference": 17.349398
+        },
+        {
+          "round": 14,
+          "order": "reference→candidate",
+          "reference": 17.067562,
+          "candidate": 6.447429
+        },
+        {
+          "round": 15,
+          "order": "candidate→reference",
+          "candidate": 4.634494,
+          "reference": 14.993987
+        },
+        {
+          "round": 16,
+          "order": "reference→candidate",
+          "reference": 12.088337,
+          "candidate": 3.729658
+        },
+        {
+          "round": 17,
+          "order": "candidate→reference",
+          "candidate": 7.864063,
+          "reference": 19.824515
+        },
+        {
+          "round": 18,
+          "order": "reference→candidate",
+          "reference": 9.360476,
+          "candidate": 4.892476
+        },
+        {
+          "round": 19,
+          "order": "candidate→reference",
+          "candidate": 3.953639,
+          "reference": 13.302797
+        },
+        {
+          "round": 20,
+          "order": "reference→candidate",
+          "reference": 10.966839,
+          "candidate": 3.181794
+        },
+        {
+          "round": 21,
+          "order": "candidate→reference",
+          "candidate": 4.900534,
+          "reference": 10.388819
+        },
+        {
+          "round": 22,
+          "order": "reference→candidate",
+          "reference": 9.10253,
+          "candidate": 3.433706
+        },
+        {
+          "round": 23,
+          "order": "candidate→reference",
+          "candidate": 6.077329,
+          "reference": 8.911094
+        },
+        {
+          "round": 24,
+          "order": "reference→candidate",
+          "reference": 8.298412,
+          "candidate": 4.349897
+        },
+        {
+          "round": 25,
+          "order": "candidate→reference",
+          "candidate": 3.155575,
+          "reference": 10.080118
+        },
+        {
+          "round": 26,
+          "order": "reference→candidate",
+          "reference": 10.315332,
+          "candidate": 4.228032
+        },
+        {
+          "round": 27,
+          "order": "candidate→reference",
+          "candidate": 3.150837,
+          "reference": 11.37505
+        },
+        {
+          "round": 28,
+          "order": "reference→candidate",
+          "reference": 10.241283,
+          "candidate": 5.844418
+        },
+        {
+          "round": 29,
+          "order": "candidate→reference",
+          "candidate": 3.228307,
+          "reference": 10.989296
+        },
+        {
+          "round": 30,
+          "order": "reference→candidate",
+          "reference": 9.820011,
+          "candidate": 3.833141
+        },
+        {
+          "round": 31,
+          "order": "candidate→reference",
+          "candidate": 4.130603,
+          "reference": 10.417398
+        },
+        {
+          "round": 32,
+          "order": "reference→candidate",
+          "reference": 10.913749,
+          "candidate": 4.502326
+        },
+        {
+          "round": 33,
+          "order": "candidate→reference",
+          "candidate": 4.837458,
+          "reference": 10.777579
+        },
+        {
+          "round": 34,
+          "order": "reference→candidate",
+          "reference": 10.120711,
+          "candidate": 4.37048
+        },
+        {
+          "round": 35,
+          "order": "candidate→reference",
+          "candidate": 3.844631,
+          "reference": 9.520969
+        },
+        {
+          "round": 36,
+          "order": "reference→candidate",
+          "reference": 10.399156,
+          "candidate": 3.443801
+        },
+        {
+          "round": 37,
+          "order": "candidate→reference",
+          "candidate": 3.164982,
+          "reference": 7.880857
+        },
+        {
+          "round": 38,
+          "order": "reference→candidate",
+          "reference": 15.191639,
+          "candidate": 7.165522
+        },
+        {
+          "round": 39,
+          "order": "candidate→reference",
+          "candidate": 7.46288,
+          "reference": 16.708784
+        }
+      ]
+    },
+    {
+      "size": 5000,
+      "query": "no-match",
+      "text": "zzqxv",
+      "visible_targets": 4759,
+      "result_count": {
+        "reference": 0,
+        "candidate": 0
+      },
+      "reference": {
+        "p50_ms": 9.322762,
+        "p95_ms": 14.476829,
+        "min_ms": 5.950279,
+        "max_ms": 14.839693
+      },
+      "candidate": {
+        "p50_ms": 4.338242,
+        "p95_ms": 7.846036,
+        "min_ms": 2.733505,
+        "max_ms": 8.51106
+      },
+      "paired_delta": {
+        "p50_ms": -4.479366000000001,
+        "p95_ms": -1.1816809999999993,
+        "min_ms": -11.300832,
+        "max_ms": -0.5451550000000003
+      },
+      "raw": [
+        {
+          "round": 0,
+          "order": "candidate→reference",
+          "candidate": 7.183172,
+          "reference": 12.449227
+        },
+        {
+          "round": 1,
+          "order": "reference→candidate",
+          "reference": 13.855263,
+          "candidate": 6.811084
+        },
+        {
+          "round": 2,
+          "order": "candidate→reference",
+          "candidate": 2.809594,
+          "reference": 12.733619
+        },
+        {
+          "round": 3,
+          "order": "reference→candidate",
+          "reference": 12.660932,
+          "candidate": 8.181566
+        },
+        {
+          "round": 4,
+          "order": "candidate→reference",
+          "candidate": 3.175997,
+          "reference": 14.476829
+        },
+        {
+          "round": 5,
+          "order": "reference→candidate",
+          "reference": 11.87826,
+          "candidate": 4.761554
+        },
+        {
+          "round": 6,
+          "order": "candidate→reference",
+          "candidate": 7.846036,
+          "reference": 11.788284
+        },
+        {
+          "round": 7,
+          "order": "reference→candidate",
+          "reference": 10.279277,
+          "candidate": 6.520482
+        },
+        {
+          "round": 8,
+          "order": "candidate→reference",
+          "candidate": 6.933807,
+          "reference": 14.325614
+        },
+        {
+          "round": 9,
+          "order": "reference→candidate",
+          "reference": 14.382176,
+          "candidate": 3.792441
+        },
+        {
+          "round": 10,
+          "order": "candidate→reference",
+          "candidate": 6.575268,
+          "reference": 12.181082
+        },
+        {
+          "round": 11,
+          "order": "reference→candidate",
+          "reference": 12.954855,
+          "candidate": 4.655802
+        },
+        {
+          "round": 12,
+          "order": "candidate→reference",
+          "candidate": 3.696878,
+          "reference": 13.159727
+        },
+        {
+          "round": 13,
+          "order": "reference→candidate",
+          "reference": 14.539931,
+          "candidate": 4.777154
+        },
+        {
+          "round": 14,
+          "order": "candidate→reference",
+          "candidate": 5.435784,
+          "reference": 11.969806
+        },
+        {
+          "round": 15,
+          "order": "reference→candidate",
+          "reference": 7.108897,
+          "candidate": 6.355112
+        },
+        {
+          "round": 16,
+          "order": "candidate→reference",
+          "candidate": 4.338242,
+          "reference": 14.839693
+        },
+        {
+          "round": 17,
+          "order": "reference→candidate",
+          "reference": 13.035482,
+          "candidate": 7.006158
+        },
+        {
+          "round": 18,
+          "order": "candidate→reference",
+          "candidate": 4.429046,
+          "reference": 9.322762
+        },
+        {
+          "round": 19,
+          "order": "reference→candidate",
+          "reference": 7.721202,
+          "candidate": 3.252842
+        },
+        {
+          "round": 20,
+          "order": "candidate→reference",
+          "candidate": 3.696089,
+          "reference": 6.535656
+        },
+        {
+          "round": 21,
+          "order": "reference→candidate",
+          "reference": 6.802036,
+          "candidate": 4.516858
+        },
+        {
+          "round": 22,
+          "order": "candidate→reference",
+          "candidate": 2.836193,
+          "reference": 9.380859
+        },
+        {
+          "round": 23,
+          "order": "reference→candidate",
+          "reference": 7.933887,
+          "candidate": 3.647848
+        },
+        {
+          "round": 24,
+          "order": "candidate→reference",
+          "candidate": 4.399912,
+          "reference": 7.857732
+        },
+        {
+          "round": 25,
+          "order": "reference→candidate",
+          "reference": 6.801622,
+          "candidate": 4.631689
+        },
+        {
+          "round": 26,
+          "order": "candidate→reference",
+          "candidate": 5.405124,
+          "reference": 5.950279
+        },
+        {
+          "round": 27,
+          "order": "reference→candidate",
+          "reference": 6.814384,
+          "candidate": 3.114203
+        },
+        {
+          "round": 28,
+          "order": "candidate→reference",
+          "candidate": 3.199293,
+          "reference": 7.123227
+        },
+        {
+          "round": 29,
+          "order": "reference→candidate",
+          "reference": 8.466653,
+          "candidate": 3.030891
+        },
+        {
+          "round": 30,
+          "order": "candidate→reference",
+          "candidate": 3.58379,
+          "reference": 8.637661
+        },
+        {
+          "round": 31,
+          "order": "reference→candidate",
+          "reference": 6.961698,
+          "candidate": 3.50841
+        },
+        {
+          "round": 32,
+          "order": "candidate→reference",
+          "candidate": 4.006202,
+          "reference": 7.321597
+        },
+        {
+          "round": 33,
+          "order": "reference→candidate",
+          "reference": 7.313324,
+          "candidate": 3.703698
+        },
+        {
+          "round": 34,
+          "order": "candidate→reference",
+          "candidate": 2.733505,
+          "reference": 8.793552
+        },
+        {
+          "round": 35,
+          "order": "reference→candidate",
+          "reference": 6.371041,
+          "candidate": 3.14469
+        },
+        {
+          "round": 36,
+          "order": "candidate→reference",
+          "candidate": 4.13953,
+          "reference": 7.677549
+        },
+        {
+          "round": 37,
+          "order": "reference→candidate",
+          "reference": 7.228849,
+          "candidate": 3.40551
+        },
+        {
+          "round": 38,
+          "order": "candidate→reference",
+          "candidate": 8.51106,
+          "reference": 9.692741
+        },
+        {
+          "round": 39,
+          "order": "reference→candidate",
+          "reference": 11.621104,
+          "candidate": 7.717002
+        }
+      ]
+    }
+  ]
+}

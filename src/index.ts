@@ -42,16 +42,30 @@ function tokens(value: string): string[] {
   return value.match(/[\p{L}\p{N}][\p{L}\p{N}\p{M}]*/gu) ?? [];
 }
 
-function compact(value: string): string {
-  return tokens(value).join("");
-}
-
-function containsInOrder(text: string, query: string): boolean {
+function wordCharacters(value: string): string[] {
   // Keep each letter/number and its attached marks together. Matching
   // UTF-16 halves loses supplementary characters; matching loose marks
   // would borrow a vowel sign from a different letter in a word.
-  const wordCharacters = (value: string) => value.match(/[\p{L}\p{N}]\p{M}*/gu) ?? [];
-  const queryCharacters = wordCharacters(query);
+  return value.match(/[\p{L}\p{N}]\p{M}*/gu) ?? [];
+}
+
+interface PreparedQuery {
+  readonly normalized: string;
+  readonly tokens: readonly string[];
+  readonly compact: string;
+  readonly characters: readonly string[];
+}
+
+function prepareQuery(query: string): PreparedQuery {
+  // Keep the existing normalization of the already-normalized query, but
+  // perform query-only work once rather than for every target.
+  const normalized = normalize(query);
+  const queryTokens = tokens(normalized);
+  const compact = queryTokens.join("");
+  return { normalized, tokens: queryTokens, compact, characters: wordCharacters(compact) };
+}
+
+function containsInOrder(text: string, queryCharacters: readonly string[]): boolean {
   if (queryCharacters.length < 2) return false;
   let queryIndex = 0;
 
@@ -67,37 +81,34 @@ function containsInOrder(text: string, query: string): boolean {
   return false;
 }
 
-function getMatchTier(label: string, query: string): MatchTier | undefined {
+function getMatchTier(label: string, query: PreparedQuery): MatchTier | undefined {
   const normalizedLabel = normalize(label);
-  const normalizedQuery = normalize(query);
   const labelTokens = tokens(normalizedLabel);
-  const queryTokens = tokens(normalizedQuery);
 
   if (
-    normalizedLabel === normalizedQuery ||
-    queryTokens.length > 0 &&
-      queryTokens.every((queryToken) => labelTokens.includes(queryToken))
+    normalizedLabel === query.normalized ||
+    query.tokens.length > 0 &&
+      query.tokens.every((queryToken) => labelTokens.includes(queryToken))
   ) {
     return "exact";
   }
 
   if (
-    queryTokens.length > 0 &&
-    queryTokens.every((queryToken) =>
+    query.tokens.length > 0 &&
+    query.tokens.every((queryToken) =>
       labelTokens.some((labelToken) => labelToken.startsWith(queryToken)),
     )
   ) {
     return "prefix";
   }
 
-  const compactLabel = compact(normalizedLabel);
-  const compactQuery = compact(normalizedQuery);
+  const compactLabel = labelTokens.join("");
 
-  if (compactQuery.length > 0 && compactLabel.includes(compactQuery)) {
+  if (query.compact.length > 0 && compactLabel.includes(query.compact)) {
     return "substring";
   }
 
-  if (containsInOrder(compactLabel, compactQuery)) {
+  if (containsInOrder(compactLabel, query.characters)) {
     return "fuzzy";
   }
 
@@ -134,6 +145,7 @@ export function rankTargets(
   options: SearchOptions = {},
 ): RankedTarget[] {
   const normalizedQuery = normalize(query);
+  const preparedQuery = normalizedQuery ? prepareQuery(normalizedQuery) : undefined;
   const ranked: RankedTarget[] = [];
 
   targets.forEach((target, originalIndex) => {
@@ -141,8 +153,8 @@ export function rankTargets(
       return;
     }
 
-    const matchTier = normalizedQuery
-      ? getMatchTier(target.label, normalizedQuery)
+    const matchTier = preparedQuery
+      ? getMatchTier(target.label, preparedQuery)
       : "exact";
 
     if (!matchTier) {
